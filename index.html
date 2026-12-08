@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Bus Assistant — Live Route Console &amp; ECourse Training</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="bus-ops.css" />
+</head>
+<body>
+  <div class="app-viewport">
+    <div class="ecourse-shell" id="app-shell">
+      <!-- LEFT NAVIGATION SIDEBAR -->
+      <aside class="left-sidebar" aria-label="Primary navigation">
+        <div class="left-sidebar-sticky">
+          <div class="brand-row">
+            <div class="brand-circles" aria-hidden="true">
+              <span class="circle-teal"></span>
+              <span class="circle-amber"></span>
+            </div>
+            <span class="brand-name">Bus Assistant</span>
+          </div>
+
+          <div class="brand-illustration">
+            <img src="assets/ecourse-bus.png" alt="ECourse school bus assistant greeting parent and student" />
+          </div>
+
+          <nav class="side-nav" aria-label="Course sections">
+          <button type="button" class="nav-item active" data-view="dashboard">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+                <rect x="2" y="2" width="7" height="7" rx="1.8"/>
+                <rect x="11" y="2" width="7" height="7" rx="1.8"/>
+                <rect x="2" y="11" width="7" height="7" rx="1.8"/>
+                <rect x="11" y="11" width="7" height="7" rx="1.8"/>
+              </svg>
+            </span>
+            <span>Dashboard</span>
+          </button>
+
+          <button type="button" class="nav-item" data-view="bus-ops">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="14" height="10" rx="2.5"/>
+                <path d="M3 9h14M6.5 14v2M13.5 14v2"/>
+                <circle cx="6.5" cy="11.5" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="13.5" cy="11.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+            <span>Live Bus Console</span>
+          </button>
+
+          <button type="button" class="nav-item" data-view="courses">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="2.5" width="12" height="15" rx="2"/>
+                <path d="M7.5 6.5h5M7.5 10h5M7.5 13.5h3.5"/>
+              </svg>
+            </span>
+            <span>Courses</span>
+          </button>
+
+          <button type="button" class="nav-item" data-view="materials">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4.5A2 2 0 0 1 6 2.5h9.5v15H6a2 2 0 0 1-2-2v-11z"/>
+                <path d="M7.5 6.5h5M7.5 9.5h5"/>
+              </svg>
+            </span>
+            <span>Materials</span>
+          </button>
+
+          <button type="button" class="nav-item" data-view="messages">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 4.5h14v9.5H7.5L4 17v-3H3V4.5z"/>
+                <circle cx="15.5" cy="5.5" r="2.2" fill="#EF4444" stroke="none"/>
+              </svg>
+            </span>
+            <span>Messages</span>
+          </button>
+
+          <button type="button" class="nav-item" data-view="achievements">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M6 3.5h8v4.5a4 4 0 0 1-8 0V3.5z"/>
+                <path d="M6 5H3.5a1.5 1.5 0 0 0 0 3H6M14 5h2.5a1.5 1.5 0 0 1 0 3H14M10 12v3.5M7 16.5h6"/>
+              </svg>
+            </span>
+            <span>Achievements</span>
+          </button>
+        </nav>
+
+        <!-- Promo Upgrade Card matching Dribbble -->
+        <div class="upgrade-card">
+          <div class="upgrade-illo" aria-hidden="true">
+            <!-- Friendly Bus Mascot / Companion SVG (replaceable with ChatGPT Image #1) -->
+            <svg viewBox="0 0 96 76" width="84" height="68" fill="none">
+              <ellipse cx="48" cy="68" rx="30" ry="6" fill="#E8D8C3"/>
+              <rect x="22" y="20" width="52" height="38" rx="11" fill="#475569"/>
+              <rect x="27" y="26" width="42" height="14" rx="5" fill="#FDE68A"/>
+              <circle cx="38" cy="33" r="2.5" fill="#1E293B"/>
+              <circle cx="58" cy="33" r="2.5" fill="#1E293B"/>
+              <path d="M44 36c2 2.5 6 2.5 8 0" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+              <rect x="30" y="45" width="36" height="5" rx="2.5" fill="#DC9D4B"/>
+              <circle cx="33" cy="60" r="6" fill="#1E293B" stroke="#F8FAFC" stroke-width="2"/>
+              <circle cx="63" cy="60" r="6" fill="#1E293B" stroke="#F8FAFC" stroke-width="2"/>
+              <rect x="38" y="13" width="20" height="7" rx="3" fill="#2E93A3"/>
+            </svg>
+          </div>
+          <p class="upgrade-title">Upgrade now</p>
+          <p class="upgrade-sub">unlock all 4 levels</p>
+          <button type="button" class="btn-go-pro" id="btn-go-pro">Go Pro</button>
+        </div>
+
+        <div class="sidebar-footer">
+          <button type="button" class="nav-item compact" id="btn-open-settings">
+            <span class="nav-icon" aria-hidden="true">⚙</span>
+            <span>Settings</span>
+          </button>
+            <button type="button" class="nav-item compact" id="btn-open-help">
+              <span class="nav-icon" aria-hidden="true">ⓘ</span>
+              <span>Help</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- CENTER MAIN CONTENT -->
+      <main class="center-pane" id="main-content">
+        <!-- Top Greeting Bar -->
+        <header class="top-bar">
+          <div>
+            <p class="date-label" id="today-date">Monday, December 7, 2026</p>
+            <h1 class="greeting-title" id="greeting-title">Morning Hiền,</h1>
+          </div>
+
+          <div class="top-bar-actions">
+            <button type="button" class="live-ops-pill" id="btn-open-bus-ops" title="Open Live Route &amp; Student Safety Console">
+              <span aria-hidden="true">🚌</span>
+              <span>Live Route</span>
+            </button>
+
+            <button type="button" class="level-pill" id="btn-level-cycle" title="Switch active curriculum level">
+              <span id="active-level-badge">Level 1 • Basic</span>
+            </button>
+
+            <button type="button" class="icon-circle-btn" id="btn-open-search" aria-label="Search units and vocabulary">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="8.5" cy="8.5" r="5.5"/>
+                <path d="M13 13l4 4" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <button type="button" class="avatar-btn" id="btn-open-auth" aria-label="Account and sign in">
+              <span class="avatar-initials" id="header-avatar-initials">H</span>
+              <span class="provider-dot" id="header-provider-dot" title="Signed in">G</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- VIEW 1: DRIBBBLE DASHBOARD -->
+        <section id="view-dashboard" class="view-section active">
+          <div class="bento-grid">
+            <!-- Top-Left Lavender/Slate Card with 4 Lesson Progress Cards -->
+            <div class="lessons-container-card">
+              <div id="dashboard-lessons-stack" class="lessons-stack">
+                <!-- Populated dynamically -->
+              </div>
+              <div class="see-all-wrap">
+                <button type="button" class="see-all-link" id="btn-see-all">See all</button>
+              </div>
+            </div>
+
+            <!-- Top-Right Cream Motivation Card -->
+            <div class="motivation-card">
+              <div class="motivation-illo" aria-hidden="true">
+                <!-- Study Desk Flat Illustration (replaceable with ChatGPT Image #2) -->
+                <svg viewBox="0 0 220 155" width="205" height="145" fill="none">
+                  <rect x="64" y="10" width="76" height="4" rx="2" fill="#CBD5E1"/>
+                  <rect x="74" y="2" width="12" height="8" rx="1" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1"/>
+                  <rect x="89" y="0" width="10" height="10" rx="1" fill="#FDE68A" stroke="#94A3B8" stroke-width="1"/>
+                  <rect x="103" y="2" width="14" height="8" rx="1" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+                  <!-- Desk -->
+                  <path d="M24 92h172" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M36 92v54M184 92v54" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+                  <!-- Laptop -->
+                  <path d="M88 92l8-28h32l-8 28H88z" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+                  <rect x="64" y="88" width="44" height="4" rx="2" fill="#64748B"/>
+                  <!-- Cat / Mascot on desk -->
+                  <ellipse cx="52" cy="84" rx="14" ry="7" fill="#E49B3D"/>
+                  <circle cx="62" cy="79" r="6" fill="#E49B3D"/>
+                  <path d="M38 85c-6-2-8-6-5-9" stroke="#E49B3D" stroke-width="3" stroke-linecap="round"/>
+                  <!-- Person studying -->
+                  <path d="M138 66c12 0 20 8 22 24h-28l-14-12 6-12h14z" fill="#E49B3D"/>
+                  <path d="M142 90l-16 52h12l16-42 12 42h12l-14-52" fill="#2E93A3"/>
+                  <circle cx="144" cy="48" r="10" fill="#FDBA74"/>
+                  <path d="M136 44c3-6 14-6 18 0" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M132 70l-22 14" stroke="#FDBA74" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="motivation-quote">
+                Don't let <span class="teal-accent">your goals</span><br/>stay hanging. ;)
+              </p>
+              <button type="button" class="btn-resume-inline" id="btn-resume-unit">
+                Continue <span id="resume-unit-label">Unit 1</span> →
+              </button>
+            </div>
+
+            <!-- Bottom-Left Elevated Test Results Card -->
+            <div class="test-results-card">
+              <div class="card-top-row">
+                <h2>Test Results</h2>
+                <select id="dashboard-test-filter" class="mini-select" aria-label="Filter test results by level">
+                  <option value="all">All Levels</option>
+                  <option value="1">Level 1</option>
+                  <option value="2">Level 2</option>
+                  <option value="3">Level 3</option>
+                  <option value="4">Level 4</option>
+                </select>
+              </div>
+              <div class="results-grid" id="dashboard-results-grid">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <!-- Bottom-Right Reminders Card -->
+            <div class="reminders-card">
+              <div class="card-top-row">
+                <h2>Reminders</h2>
+                <span class="reminder-badge" id="reminder-count-badge">3</span>
+              </div>
+              <ul class="reminders-list" id="dashboard-reminders-list">
+                <!-- Populated dynamically -->
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: COURSES (4 LEVELS & 21 UNITS) -->
+        <section id="view-courses" class="view-section" hidden>
+          <div class="section-header-bar">
+            <div>
+              <h2>Curriculum Levels &amp; 21 Situational Units</h2>
+              <p class="muted-sub" id="curriculum-meta-vi">Giáo trình Tiếng Anh Giao tiếp Tình huống cho Trợ lý Xe buýt Trường Quốc tế</p>
+            </div>
+            <div class="level-filter-pills" id="courses-level-pills"></div>
+          </div>
+          <div id="courses-grid" class="courses-grid"></div>
+        </section>
+
+        <!-- VIEW 3: INTERACTIVE UNIT PLAYER (DIALOGUE + AUDIO + SPEED + VIETNAMESE EXPLANATIONS) -->
+        <section id="view-unit" class="view-section" hidden>
+          <div class="unit-player-header">
+            <button type="button" class="btn-back" id="btn-back-to-courses">← All Units</button>
+            <div class="unit-meta-badges">
+              <span class="channel-badge" id="unit-channel-badge">At the Bus Door</span>
+              <span class="level-badge-soft" id="unit-level-badge">Level 1 • A1</span>
+              <span class="level-badge-soft" id="unit-progress-badge">Progress: 0%</span>
+            </div>
+            <button type="button" class="btn-complete-unit" id="btn-toggle-unit-complete">Mark Unit Completed</button>
+          </div>
+
+          <div class="unit-hero-box">
+            <h2 id="unit-title-en">Unit Title</h2>
+            <p class="vi-subtitle" id="unit-title-vi">Tiêu đề tiếng Việt</p>
+            <div class="vi-explain-card">
+              <p><strong>Ngữ cảnh (Context):</strong> <span id="unit-context-vi"></span></p>
+              <p><strong>Mục tiêu (Goal):</strong> <span id="unit-goal-vi"></span></p>
+            </div>
+          </div>
+
+          <!-- Audio Studio Control Bar -->
+          <div class="audio-studio-bar" role="region" aria-label="Dialogue audio studio">
+            <div class="audio-controls-left">
+              <button type="button" class="btn-audio-main" id="btn-play-dialogue">▶ Play Dialogue</button>
+              <button type="button" class="btn-audio-sec" id="btn-stop-dialogue" disabled>■ Stop</button>
+            </div>
+
+            <div class="speed-control-group">
+              <label for="audio-speed-range">Speed: <strong id="speed-readout">1.0x</strong></label>
+              <input type="range" id="audio-speed-range" min="0.6" max="1.35" step="0.05" value="1.0" />
+              <div class="speed-presets">
+                <button type="button" class="speed-chip" data-speed="0.75">0.75x</button>
+                <button type="button" class="speed-chip active" data-speed="1.0">1.0x</button>
+                <button type="button" class="speed-chip" data-speed="1.2">1.2x</button>
+              </div>
+            </div>
+
+            <div class="roleplay-select-wrap">
+              <label for="roleplay-mode">Roleplay:</label>
+              <select id="roleplay-mode" class="mini-select">
+                <option value="all">Listen Both</option>
+                <option value="mute-assistant">Practice as Bus Assistant</option>
+                <option value="mute-parent">Practice as Parent</option>
+              </select>
+            </div>
+
+            <div class="voice-cast-row">
+              <div class="voice-select-wrap">
+                <label for="assistant-voice-profile">Bus Assistant:</label>
+                <select id="assistant-voice-profile" class="mini-select" aria-label="Bus Assistant voice gender">
+                  <option value="female-35" selected>Female</option>
+                  <option value="male-35">Male</option>
+                </select>
+              </div>
+              <div class="voice-select-wrap">
+                <label for="parent-voice-profile">Parent:</label>
+                <select id="parent-voice-profile" class="mini-select" aria-label="Parent voice gender">
+                  <option value="female-35">Female</option>
+                  <option value="male-35" selected>Male</option>
+                </select>
+              </div>
+              <span class="voice-engine-hint" id="voice-engine-hint" title="Matched browser speech voices">Voices ready</span>
+            </div>
+          </div>
+
+          <!-- Unit Sub-Panels -->
+          <div class="unit-sub-tabs">
+            <button type="button" class="unit-sub-btn active" data-unit-tab="dialogue">Dialogue &amp; Audio</button>
+            <button type="button" class="unit-sub-btn" data-unit-tab="vocabulary">Vocabulary (<span id="vocab-count-label">0</span>)</button>
+            <button type="button" class="unit-sub-btn" data-unit-tab="practice">4-Step Practice &amp; Notes</button>
+            <button type="button" class="unit-sub-btn" data-unit-tab="writing">Writing Exercise</button>
+          </div>
+
+          <div id="unit-tab-dialogue" class="unit-tab-pane active">
+            <div id="dialogue-lines-list" class="dialogue-lines"></div>
+          </div>
+
+          <div id="unit-tab-vocabulary" class="unit-tab-pane" hidden>
+            <div id="vocab-cards-grid" class="vocab-grid"></div>
+          </div>
+
+          <div id="unit-tab-practice" class="unit-tab-pane" hidden>
+            <div class="practice-split">
+              <div class="practice-box">
+                <div class="card-top-row" style="margin-bottom: 10px;">
+                  <h3 style="margin: 0;">4-Step Practice Flow (Thực hành 4 bước)</h3>
+                  <span class="channel-badge" id="practice-progress-note">0/4 done</span>
+                </div>
+                <div id="practice-steps-list" class="steps-list"></div>
+              </div>
+              <div class="practice-box">
+                <h3>Policy &amp; Cultural Notes (Lưu ý nghiệp vụ)</h3>
+                <ul id="policy-notes-list" class="notes-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div id="unit-tab-writing" class="unit-tab-pane" hidden>
+            <div class="writing-box">
+              <h3>Writing Task</h3>
+              <p class="en-prompt" id="writing-prompt-en"></p>
+              <p class="vi-explain" id="writing-task-vi"></p>
+              <div class="hints-row" id="writing-hints"></div>
+              <label for="writing-textarea" class="sr-only">Your written response</label>
+              <textarea id="writing-textarea" rows="4" placeholder="Type your English message or report here..."></textarea>
+              <div class="writing-actions">
+                <button type="button" class="btn-go-pro" id="btn-check-writing">Check Text</button>
+                <button type="button" class="btn-outline-pill" id="btn-copy-writing">Copy Text</button>
+                <button type="button" class="btn-outline-pill" id="btn-toggle-sample">Show Sample Answer</button>
+              </div>
+              <div id="writing-check-result" class="writing-check-result" hidden></div>
+              <div id="writing-sample-box" class="sample-answer-box" hidden>
+                <strong>Sample Answer:</strong>
+                <p id="writing-sample-text"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: MATERIALS (ADDONS: VOICE GLOSSARY, DE-ESCALATION, SCRIPTS) -->
+        <section id="view-materials" class="view-section" hidden>
+          <div class="section-header-bar">
+            <div>
+              <h2>Materials &amp; Field Reference</h2>
+              <p class="muted-sub">Thuật ngữ chuyên ngành, câu hạ nhiệt 4 bước và kịch bản luyện nghe–nói</p>
+            </div>
+          </div>
+          <div id="materials-content" class="materials-stack"></div>
+        </section>
+
+        <!-- VIEW 6: MESSAGES (BIDIRECTIONAL TRANSLATOR + QUICK SMS TEMPLATES) -->
+        <section id="view-messages" class="view-section" hidden>
+          <div class="section-header-bar">
+            <div>
+              <h2>Parent Message Translator &amp; Quick SMS</h2>
+              <p class="muted-sub">Translate messages between Vietnamese and English, then copy to Zalo, Viber, or SMS</p>
+            </div>
+          </div>
+
+          <div class="translator-card">
+            <div class="translator-toolbar">
+              <div class="direction-toggle" role="group" aria-label="Translation direction">
+                <button type="button" class="chip-filter active" data-translate-dir="vi-en">Vietnamese → English</button>
+                <button type="button" class="chip-filter" data-translate-dir="en-vi">English → Vietnamese</button>
+              </div>
+              <button type="button" class="btn-outline-pill" id="btn-swap-translate" title="Swap languages">⇄ Swap</button>
+            </div>
+
+            <div class="translator-samples" id="translator-samples"></div>
+
+            <div class="translator-grid">
+              <div class="translator-pane">
+                <label for="translate-input" id="translate-input-label">Vietnamese Input</label>
+                <textarea id="translate-input" rows="4" placeholder="e.g., Chào phụ huynh, xe số 05 đang kẹt xe nên sẽ đến trễ khoảng 15 phút..."></textarea>
+              </div>
+
+              <div class="translator-pane">
+                <label for="translate-output" id="translate-output-label">English Output (Editable)</label>
+                <textarea id="translate-output" rows="4" placeholder="Translation will appear here..."></textarea>
+              </div>
+            </div>
+
+            <div class="translator-actions">
+              <button type="button" class="btn-go-pro" id="btn-run-translate">Translate</button>
+              <button type="button" class="btn-outline-pill" id="btn-copy-translation">Copy Text</button>
+              <button type="button" class="btn-line-audio" id="btn-speak-translation">🔊 Listen (EN)</button>
+              <button type="button" class="btn-outline-pill" id="btn-clear-translate">Clear</button>
+              <span id="translate-status" class="translate-status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="section-header-bar" style="margin-top: 24px;">
+            <div>
+              <h2>Quick Parent SMS Templates</h2>
+              <p class="muted-sub">Mẫu tin nhắn nhanh tiếng Anh kèm giải thích tiếng Việt để gửi phụ huynh</p>
+            </div>
+          </div>
+          <div id="messages-templates-grid" class="templates-grid"></div>
+        </section>
+
+        <!-- VIEW 7: ACHIEVEMENTS & END-OF-LEVEL TESTS -->
+        <section id="view-achievements" class="view-section" hidden>
+          <div class="section-header-bar">
+            <div>
+              <h2>Level Assessments &amp; Certifications</h2>
+              <p class="muted-sub">Bài kiểm tra cuối cấp độ (40 câu trắc nghiệm + điền câu + viết)</p>
+            </div>
+            <div class="level-filter-pills" id="test-level-selector"></div>
+          </div>
+          <div id="test-arena-container"></div>
+        </section>
+
+        <!-- VIEW 8: LIVE ROUTE & STUDENT SAFETY CONSOLE -->
+        <section id="view-bus-ops" class="view-section" hidden>
+          <header class="app-header" role="banner">
+            <div class="header-brand">
+              <div class="bus-badge" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <rect x="3" y="6" width="26" height="17" rx="4" fill="#FBBF24" stroke="#0F172A" stroke-width="2"/>
+                  <rect x="6" y="9" width="6" height="6" rx="1" fill="#0F172A"/>
+                  <rect x="14" y="9" width="6" height="6" rx="1" fill="#0F172A"/>
+                  <rect x="22" y="9" width="4" height="6" rx="1" fill="#0F172A"/>
+                  <circle cx="9" cy="24" r="3" fill="#0F172A" stroke="#F8FAFC" stroke-width="1.5"/>
+                  <circle cx="23" cy="24" r="3" fill="#0F172A" stroke="#F8FAFC" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div>
+                <h2 class="app-title">School Bus Assistant — Live Console</h2>
+                <p class="app-subtitle" id="header-trip-meta">Bus #42 • Oakridge District</p>
+              </div>
+            </div>
+
+            <div class="header-controls">
+              <div class="control-group">
+                <label for="route-select" class="sr-only">Active Route</label>
+                <select id="route-select" class="header-select" aria-label="Select route"></select>
+              </div>
+
+              <div class="control-group" role="group" aria-label="Trip period">
+                <button type="button" class="seg-btn active" id="btn-period-am" data-period="AM">AM Pickup</button>
+                <button type="button" class="seg-btn" id="btn-period-pm" data-period="PM">PM Drop-off</button>
+              </div>
+
+              <button type="button" class="icon-pill-btn" id="btn-voice-toggle" aria-pressed="false" title="Toggle voice stop announcements">
+                <span aria-hidden="true">🔊</span>
+                <span class="btn-label">Voice: Off</span>
+              </button>
+
+              <button type="button" class="icon-pill-btn" id="btn-contrast-toggle" aria-pressed="false" title="Toggle high-contrast sunlight mode">
+                <span aria-hidden="true">☀️</span>
+                <span class="btn-label">Sunlight</span>
+              </button>
+
+              <button type="button" class="icon-pill-btn danger-outline" id="btn-reset-demo" title="Reset demo trip state">
+                <span aria-hidden="true">↺</span>
+                <span class="btn-label">Reset</span>
+              </button>
+            </div>
+          </header>
+
+          <section class="kpi-strip" aria-label="Live trip summary">
+            <div class="kpi-card">
+              <span class="kpi-label">Trip Status</span>
+              <strong class="kpi-value" id="kpi-trip-status">In Progress</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label" id="kpi-onboard-label">On Bus Now</span>
+              <strong class="kpi-value accent" id="kpi-onboard">0 / 0</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Waiting / Remaining</span>
+              <strong class="kpi-value" id="kpi-waiting">0</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Absent / Notified</span>
+              <strong class="kpi-value muted" id="kpi-absent">0</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Schedule</span>
+              <strong class="kpi-value" id="kpi-schedule">On Time</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Safety Walk</span>
+              <strong class="kpi-value" id="kpi-safety">Pending</strong>
+            </div>
+          </section>
+
+          <nav class="tab-bar" aria-label="Assistant views" role="tablist">
+            <button type="button" role="tab" aria-selected="true" aria-controls="panel-route" id="tab-route" class="tab-btn active" data-tab="route">
+              Live Route &amp; Check-In
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-roster" id="tab-roster" class="tab-btn" data-tab="roster">
+              Full Manifest
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-seating" id="tab-seating" class="tab-btn" data-tab="seating">
+              Bus Cabin &amp; Seats
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-safety" id="tab-safety" class="tab-btn" data-tab="safety">
+              Safety &amp; Child Check
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-comms" id="tab-comms" class="tab-btn" data-tab="comms">
+              Dispatch &amp; Alerts
+            </button>
+          </nav>
+
+          <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+          <div class="main-workspace">
+            <!-- TAB 1: LIVE ROUTE & CHECK-IN -->
+            <section id="panel-route" class="tab-panel active" role="tabpanel" aria-labelledby="tab-route">
+              <div class="route-grid">
+                <div class="route-primary">
+                  <article class="card spotlight-card" aria-labelledby="active-stop-heading">
+                    <div class="spotlight-top">
+                      <div>
+                        <span class="eyebrow" id="active-stop-seq">Stop 1 of 5</span>
+                        <h2 id="active-stop-heading" class="stop-title">Loading stop...</h2>
+                        <p class="stop-meta" id="active-stop-meta">Scheduled 07:15 AM • ETA 07:15 AM</p>
+                      </div>
+                      <div class="stop-nav-actions">
+                        <button type="button" class="btn btn-secondary" id="btn-prev-stop">← Previous Stop</button>
+                        <button type="button" class="btn btn-primary" id="btn-next-stop">Arrive / Next Stop →</button>
+                      </div>
+                    </div>
+
+                    <div class="stop-quick-bar">
+                      <button type="button" class="btn btn-success" id="btn-board-all-stop">
+                        ✓ Mark All Waiting at Stop
+                      </button>
+                      <button type="button" class="btn btn-outline" id="btn-announce-stop">
+                        📢 Announce Stop
+                      </button>
+                      <button type="button" class="btn btn-outline" id="btn-undo-action" disabled>
+                        ↩ Undo Last
+                      </button>
+                    </div>
+
+                    <div id="active-stop-students" class="student-list" aria-label="Students at current stop"></div>
+                  </article>
+
+                  <div id="stop-special-banner" class="alert-banner hidden" role="status">
+                    <span class="alert-icon" aria-hidden="true">⚠️</span>
+                    <div id="stop-special-text"></div>
+                  </div>
+                </div>
+
+                <aside class="route-sidebar" aria-label="Route map and stop sequence">
+                  <article class="card map-card">
+                    <div class="card-header">
+                      <h2>Route Map</h2>
+                      <div class="delay-control">
+                        <label for="delay-select">Delay:</label>
+                        <select id="delay-select" class="compact-select">
+                          <option value="0">On Time (0m)</option>
+                          <option value="5">+5 min</option>
+                          <option value="10">+10 min</option>
+                          <option value="15">+15 min</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="svg-map-wrap">
+                      <svg id="route-map-svg" viewBox="0 0 420 260" role="img" aria-label="Interactive school bus route map showing stops and current bus location"></svg>
+                    </div>
+                  </article>
+
+                  <article class="card timeline-card">
+                    <div class="card-header">
+                      <h2>Stop Timeline</h2>
+                      <span class="pill-count" id="timeline-progress-pill">0 / 0 done</span>
+                    </div>
+                    <ol id="stop-timeline" class="stop-timeline"></ol>
+                  </article>
+                </aside>
+              </div>
+            </section>
+
+            <!-- TAB 2: FULL STUDENT MANIFEST -->
+            <section id="panel-roster" class="tab-panel" role="tabpanel" aria-labelledby="tab-roster" hidden>
+              <article class="card">
+                <div class="roster-toolbar">
+                  <div class="search-field">
+                    <label for="roster-search">Search Student or Stop</label>
+                    <input type="search" id="roster-search" placeholder="Name, grade, stop, or allergy note..." />
+                  </div>
+                  <div class="filter-field">
+                    <label for="roster-status-filter">Status Filter</label>
+                    <select id="roster-status-filter">
+                      <option value="all">All Students</option>
+                      <option value="waiting">Waiting</option>
+                      <option value="onboard">On Bus</option>
+                      <option value="dropped">Dropped Off</option>
+                      <option value="absent">Absent / No-Show</option>
+                    </select>
+                  </div>
+                  <div class="roster-actions">
+                    <button type="button" class="btn btn-outline" id="btn-export-csv">⬇ Export CSV Report</button>
+                  </div>
+                </div>
+
+                <div class="table-scroll">
+                  <table class="manifest-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Student</th>
+                        <th scope="col">Stop</th>
+                        <th scope="col">Seat</th>
+                        <th scope="col">Safety / Medical Notes</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody id="roster-tbody"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+
+            <!-- TAB 3: BUS CABIN & SEATING -->
+            <section id="panel-seating" class="tab-panel" role="tabpanel" aria-labelledby="tab-seating" hidden>
+              <div class="seating-layout">
+                <article class="card">
+                  <div class="card-header">
+                    <h2>Bus Cabin Seating Map</h2>
+                    <div class="seat-legend" aria-label="Seat legend">
+                      <span class="legend-item"><span class="swatch occupied"></span> On Bus</span>
+                      <span class="legend-item"><span class="swatch assigned"></span> Assigned (Not Boarded)</span>
+                      <span class="legend-item"><span class="swatch priority"></span> Priority / Medical</span>
+                      <span class="legend-item"><span class="swatch empty"></span> Open</span>
+                    </div>
+                  </div>
+                  <p class="helper-text">Select any seat to inspect the assigned student, medical alerts, or check them in.</p>
+                  <div class="bus-cabin" id="bus-cabin-grid" role="region" aria-label="Interactive bus seat grid"></div>
+                </article>
+
+                <aside class="card seat-inspector" aria-label="Selected seat details">
+                  <h2>Seat Inspector</h2>
+                  <div id="seat-inspector-body" class="seat-inspector-body">
+                    <p class="muted-text">Tap a seat in the cabin diagram to view student details, guardian contact, and quick check-in actions.</p>
+                  </div>
+                </aside>
+              </div>
+            </section>
+
+            <!-- TAB 4: SAFETY & CHILD CHECK -->
+            <section id="panel-safety" class="tab-panel" role="tabpanel" aria-labelledby="tab-safety" hidden>
+              <div class="safety-grid">
+                <article class="card">
+                  <div class="card-header">
+                    <h2>Pre-Trip Safety Inspection</h2>
+                    <span class="pill-count" id="pretrip-progress-pill">0 / 0 checked</span>
+                  </div>
+                  <p class="helper-text">Complete before departing the depot or school loading zone.</p>
+                  <ul id="pretrip-list" class="checklist"></ul>
+                </article>
+
+                <article class="card">
+                  <div class="card-header">
+                    <h2>Post-Trip Sleeping Child Check</h2>
+                    <span class="pill-count" id="posttrip-status-pill">Required</span>
+                  </div>
+                  <p class="helper-text">Mandatory walk-through from front to rear seat before locking the bus.</p>
+
+                  <div id="child-check-guard" class="guard-box"></div>
+
+                  <ul id="posttrip-list" class="checklist"></ul>
+
+                  <div class="signoff-box">
+                    <label for="assistant-signature">Assistant Name / Sign-Off</label>
+                    <div class="signoff-row">
+                      <input type="text" id="assistant-signature" placeholder="Enter your full name" value="Elena Vance" />
+                      <button type="button" class="btn btn-primary" id="btn-complete-trip">
+                        Complete &amp; Certify Run
+                      </button>
+                    </div>
+                    <p id="certify-feedback" class="certify-feedback" aria-live="polite"></p>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <!-- TAB 5: DISPATCH & ALERTS -->
+            <section id="panel-comms" class="tab-panel" role="tabpanel" aria-labelledby="tab-comms" hidden>
+              <div class="comms-grid">
+                <article class="card">
+                  <h2>Log Incident or Send Parent / Dispatch Update</h2>
+                  <form id="incident-form" class="incident-form">
+                    <div class="form-row">
+                      <label for="incident-type">Category</label>
+                      <select id="incident-type">
+                        <option value="delay">Traffic / Weather Delay</option>
+                        <option value="guardian">Parent Not at Stop</option>
+                        <option value="medical">Medical / First-Aid Note</option>
+                        <option value="behavior">Student Conduct Note</option>
+                        <option value="dispatch">Dispatch Radio Update</option>
+                      </select>
+                    </div>
+                    <div class="form-row">
+                      <label for="incident-stop">Related Stop</label>
+                      <select id="incident-stop"></select>
+                    </div>
+                    <div class="form-row">
+                      <label for="incident-message">Message / Details</label>
+                      <textarea id="incident-message" rows="3" required placeholder="Describe the update or incident..."></textarea>
+                    </div>
+                    <div class="quick-templates" aria-label="Quick message templates">
+                      <span class="template-label">Templates:</span>
+                      <button type="button" class="chip-btn" data-template="Running 10 minutes behind schedule due to road construction.">+10m Construction</button>
+                      <button type="button" class="chip-btn" data-template="Arriving at stop in 2 minutes. Please have students ready.">2-Min Arrival</button>
+                      <button type="button" class="chip-btn" data-template="No guardian present at stop; keeping student safely on bus per district protocol.">Guardian Absent</button>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send &amp; Log Update</button>
+                  </form>
+                </article>
+
+                <article class="card">
+                  <div class="card-header">
+                    <h2>Live Activity &amp; Dispatch Log</h2>
+                    <span class="pill-count" id="log-count-pill">0 entries</span>
+                  </div>
+                  <ul id="activity-log" class="activity-log"></ul>
+                </article>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <!-- RIGHT GOALS SIDEBAR -->
+      <aside class="right-sidebar" aria-label="Learning goals">
+        <div class="right-sidebar-sticky">
+          <div class="goals-header-row">
+            <h2>Goals</h2>
+            <div class="goals-flag-illo" aria-hidden="true">
+              <svg viewBox="0 0 64 56" width="46" height="40" fill="none">
+                <path d="M40 10L56 16L40 24V10Z" fill="#CBD5E1" stroke="#334155" stroke-width="1.5"/>
+                <path d="M40 10v34" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="33" cy="24" r="5" fill="#FDBA74"/>
+                <path d="M22 30h16l4 18h-20v-18z" fill="#334155"/>
+                <path d="M20 34l-10-4" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="goals-illustration">
+            <img src="assets/ecourse-goals.png" alt="ECourse learning goals milestone illustration" />
+          </div>
+
+        <div class="goals-cards-stack">
+          <div class="goal-card goal-compact-row">
+            <div class="goal-text-col">
+              <p class="goal-title"><span id="goal-vocab-target">100</span> vocabularies</p>
+              <span class="goal-sub">this week</span>
+            </div>
+            <div class="goal-stat-row">
+              <span class="goal-percent green" id="goal-vocab-pct">0%</span>
+              <span class="goal-arrow amber" aria-hidden="true">↗</span>
+            </div>
+          </div>
+
+          <div class="goal-card ring-card">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 110 110" width="70" height="70">
+                <circle cx="55" cy="55" r="44" fill="none" stroke="#EDF2F7" stroke-width="9"/>
+                <circle id="goal-ring-arc" cx="55" cy="55" r="44" fill="none" stroke="#EE5D50" stroke-width="9"
+                  stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="276.46" transform="rotate(-90 55 55)"/>
+              </svg>
+              <div class="ring-center-text">
+                <strong id="goal-units-pct">0%</strong>
+                <span>done</span>
+              </div>
+            </div>
+            <div class="ring-meta-col">
+              <p class="goal-title"><span id="goal-units-target">21</span> curriculum units<br/><span class="goal-sub">this month</span></p>
+              <p class="goal-days-left"><span id="goal-days-left">25</span> days left <span class="muted-xs">to go</span></p>
+            </div>
+          </div>
+
+          <div class="goal-card goal-compact-row">
+            <div class="goal-text-col">
+              <p class="goal-title">Practice <span id="goal-dialogue-target">5</span> dialogues</p>
+              <span class="goal-sub">this week</span>
+            </div>
+            <div class="goal-stat-row">
+              <span class="goal-percent amber" id="goal-dialogue-pct">0%</span>
+              <span class="goal-arrow amber" aria-hidden="true">↘</span>
+            </div>
+          </div>
+        </div>
+
+          <button type="button" class="btn-set-goal" id="btn-open-goal-modal">
+            <span>Set new goal</span>
+            <span class="plus-circle" aria-hidden="true">+</span>
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- AUTHENTICATION MODAL (GOOGLE / FACEBOOK QUICK CONNECT) -->
+  <div id="auth-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="auth-modal-title">Sign In or Create Account</h2>
+        <button type="button" class="modal-close" data-close-modal="auth-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-sub">Connect directly with your Google or Facebook account. Your credential is synced from that connection automatically.</p>
+
+        <div class="modal-form">
+          <div class="field-group">
+            <label for="auth-fullname">Display Name (optional)</label>
+            <input type="text" id="auth-fullname" placeholder="e.g., Hiền Tran (Bus 05)" />
+          </div>
+
+          <div class="provider-tabs">
+            <button type="button" class="provider-btn" id="btn-connect-google" data-social-connect="google">
+              <span class="g-badge">G</span> Continue with Google
+            </button>
+            <button type="button" class="provider-btn" id="btn-connect-facebook" data-social-connect="facebook">
+              <span class="fb-badge">f</span> Continue with Facebook
+            </button>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn-outline-pill" id="btn-demo-hien">Quick Demo (Hiền)</button>
+          </div>
+        </div>
+
+        <div class="saved-accounts-wrap">
+          <h3>Saved Local Accounts</h3>
+          <ul id="saved-accounts-list" class="saved-accounts-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SET NEW GOAL MODAL -->
+  <div id="goal-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="goal-modal-title" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="goal-modal-title">Set New Weekly Goals</h2>
+        <button type="button" class="modal-close" data-close-modal="goal-modal" aria-label="Close">✕</button>
+      </div>
+      <form id="goal-form" class="modal-body modal-form">
+        <div class="field-group">
+          <label for="input-vocab-goal">Weekly Vocabulary Target</label>
+          <input type="number" id="input-vocab-goal" min="10" max="300" value="100" required />
+        </div>
+        <div class="field-group">
+          <label for="input-dialogue-goal">Weekly Dialogue Drills Target</label>
+          <input type="number" id="input-dialogue-goal" min="1" max="21" value="5" required />
+        </div>
+        <div class="field-group">
+          <label for="input-days-goal">Days Remaining This Month</label>
+          <input type="number" id="input-days-goal" min="1" max="31" value="25" required />
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn-set-goal compact">Update Goals</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- SEARCH MODAL -->
+  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="search-modal-title">Search Units &amp; Vocabulary</h2>
+        <button type="button" class="modal-close" data-close-modal="search-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <label for="global-search-input" class="sr-only">Search keyword</label>
+        <input type="search" id="global-search-input" placeholder="Search e.g. RFID, seatbelt, play date, breakdown..." />
+        <ul id="global-search-results" class="search-results-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- HELP / SETTINGS MODAL -->
+  <div id="info-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="info-modal-title">Settings &amp; Audio Guide</h2>
+        <button type="button" class="modal-close" data-close-modal="info-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- LIVE BUS CONSOLE: STUDENT / GUARDIAN VERIFICATION MODAL -->
+  <div id="student-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-student-name" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-student-name">Student Details</h2>
+        <button type="button" class="close-btn" id="btn-close-modal" aria-label="Close student details">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="bus-ops-data.js"></script>
+  <script src="bus-ops.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

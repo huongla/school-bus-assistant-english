@@ -1,0 +1,318 @@
+{
+  "level": 1,
+  "name_vi": "Cấp độ 1: Cơ bản — Giao tiếp hằng ngày & Thủ tục đón trả",
+  "name_en": "Level 1: Basic — Daily Routines & Boarding/Drop-off",
+  "cefr_approx": "A1",
+  "goal_vi": "Sử dụng mẫu câu ngắn (5-6 câu) để chào hỏi phụ huynh, gọi tên học sinh, điểm danh, hướng dẫn quẹt thẻ RFID, thắt dây an toàn và bàn giao tận tay an toàn.",
+  "unit_count": 6,
+  "units": [
+    {
+      "unit_number": 1,
+      "level": 1,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 1: Chào buổi sáng & Xác nhận học sinh lên xe",
+      "title_en": "Morning Greeting & Boarding Check",
+      "context_vi": "Tại điểm đón buổi sáng, trợ lý chào phụ huynh nước ngoài, gọi tên học sinh để tạo thiện cảm và xác nhận bé lên đúng xe.",
+      "goal_vi": "Chào hỏi thân thiện, gọi tên học sinh và xác nhận danh sách nhanh gọn trong 1-2 phút.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good morning, Mr. Taylor! Good morning, Emma!", "vi": "Chào buổi sáng anh Taylor! Chào buổi sáng Emma nhé!" },
+        { "speaker": "Parent", "en": "Good morning! Is Emma on the right bus today?", "vi": "Chào bạn! Hôm nay Emma lên đúng xe chưa vậy?" },
+        { "speaker": "Bus Assistant", "en": "Yes, she is on Bus 05. Let me mark her name on the register.", "vi": "Dạ đúng rồi, bé đi xe số 05 ạ. Để em đánh dấu tên bé vào danh sách." },
+        { "speaker": "Parent", "en": "Great. Please make sure she keeps her backpack with her.", "vi": "Tuyệt. Nhờ bạn nhắc bé giữ ba lô bên mình nhé." },
+        { "speaker": "Bus Assistant", "en": "Of course, Mr. Taylor. Emma, please watch your step and take your seat.", "vi": "Dạ vâng anh Taylor. Emma ơi, con bước cẩn thận và vào chỗ ngồi nhé." },
+        { "speaker": "Parent", "en": "Thank you! Have a safe trip!", "vi": "Cảm ơn bạn! Chúc chuyến xe an toàn!" }
+      ],
+      "vocabulary": [
+        { "term": "Right bus", "meaning_vi": "Đúng tuyến xe", "note_vi": "Dùng xác nhận học sinh lên đúng xe quy định" },
+        { "term": "Register / Bus list", "meaning_vi": "Danh sách điểm danh trên xe", "note_vi": "Trợ lý đối chiếu mỗi lượt lên/xuống" },
+        { "term": "Watch your step", "meaning_vi": "Cẩn thận bước chân", "note_vi": "Nhắc học sinh khi bước lên/xuống bậc cửa xe" },
+        { "term": "Take your seat", "meaning_vi": "Ngồi vào chỗ của mình", "note_vi": "Hướng dẫn học sinh ổn định chỗ ngồi ngay" },
+        { "term": "Have a safe trip", "meaning_vi": "Chúc chuyến đi an toàn", "note_vi": "Câu chúc lịch sự phổ biến của phụ huynh" }
+      ],
+      "policy_cultural_notes": [
+        "Luôn gọi tên học sinh và chào phụ huynh bằng thái độ niềm nở để xây dựng sự tin tưởng ngay đầu ngày.",
+        "Chỉ cho học sinh lên xe khi xe đã dừng hẳn và có hiệu lệnh an toàn từ tài xế/trợ lý."
+      ],
+      "policy_cultural_notes_en": [
+        "Always greet the parent warmly and use the student's name to build trust at the start of the day.",
+        "Only allow students to board after the bus has come to a complete stop and the driver/assistant gives the all-clear."
+      ],
+      "practice_4_steps": {
+        "step1": "Đọc hội thoại và trả lời: Bé Emma đi xe số mấy? Phụ huynh nhờ trợ lý lưu ý điều gì?",
+        "step1_en": "Read the dialogue and answer: Which bus is Emma on? What did the parent ask the assistant to watch for?",
+        "step2": "Điền từ: 'Let me mark her name on the ___.' / 'Please ___ your step and take your seat.'",
+        "step2_en": "Fill in the blanks: 'Let me mark her name on the ___.' / 'Please ___ your step and take your seat.'",
+        "step3": "Thay thế tên phụ huynh (Mrs. Lee), tên học sinh (Lucas) và số xe (Bus 08) rồi đọc to 3 lần.",
+        "step3_en": "Replace the parent name (Mrs. Lee), student name (Lucas), and bus number (Bus 08), then read aloud 3 times.",
+        "step4": "Đóng vai: Một người đóng phụ huynh hỏi xác nhận tuyến xe ngày đầu năm học, người kia đón bé lên xe.",
+        "step4_en": "Roleplay: One person acts as a parent confirming the bus route on the first day of school; the other welcomes the child aboard."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn ngắn (2–3 câu) chào phụ huynh mới vào đầu tuần, giới thiệu tên bạn, số xe và xác nhận tên học sinh.",
+        "prompt_en": "Write a short welcome message (2-3 sentences) to a new parent introducing yourself, your bus number, and confirming the student's name.",
+        "hints": ["Good morning, Mr./Mrs. ...", "This is [Name], Bus Assistant on Bus ...", "I am happy to welcome [Student] on board."],
+        "sample_answer_en": "Good morning, Mrs. Taylor! This is Lan, Bus Assistant on Bus 05. I am very happy to welcome Emma on board this morning."
+      }
+    },
+    {
+      "unit_number": 2,
+      "level": 1,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 2: Hướng dẫn quẹt thẻ RFID & Thắt dây an toàn",
+      "title_en": "RFID Card Tap & Seatbelt Check",
+      "context_vi": "Tại điểm đón, phụ huynh hỏi về hệ thống báo tin qua thẻ RFID và trợ lý hướng dẫn bé quẹt thẻ, thắt dây an toàn trước khi xe chạy.",
+      "goal_vi": "Giải thích ngắn gọn thao tác quẹt thẻ RFID và yêu cầu bắt buộc thắt dây an toàn.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Brown! Leo, please tap your RFID card here.", "vi": "Chào buổi sáng chị Brown! Leo ơi, con quẹt thẻ RFID ở đây nhé." },
+        { "speaker": "Parent", "en": "Will I get an email when he taps the card?", "vi": "Tôi có nhận được email khi bé quẹt thẻ không?" },
+        { "speaker": "Bus Assistant", "en": "Yes, the system sends an automatic email right after he taps it.", "vi": "Dạ có ạ, hệ thống sẽ tự động gửi email ngay khi bé quẹt thẻ." },
+        { "speaker": "Parent", "en": "That’s very helpful. Does he need help with his seatbelt?", "vi": "Thật tiện quá. Bé có cần giúp thắt dây an toàn không?" },
+        { "speaker": "Bus Assistant", "en": "I will check his seatbelt before the bus moves. Everyone must wear a seatbelt.", "vi": "Em sẽ kiểm tra dây an toàn cho bé trước khi xe chạy ạ. Tất cả học sinh đều phải thắt dây an toàn." },
+        { "speaker": "Parent", "en": "Thank you so much. Bye, Leo!", "vi": "Cảm ơn bạn nhiều. Tạm biệt Leo nhé!" }
+      ],
+      "vocabulary": [
+        { "term": "Tap your card", "meaning_vi": "Chạm/quẹt thẻ", "note_vi": "Thao tác trên máy đọc thẻ RFID khi lên/xuống xe" },
+        { "term": "Automatic email", "meaning_vi": "Email thông báo tự động", "note_vi": "Hệ thống RFID gửi cho phụ huynh khi trẻ lên/xuống" },
+        { "term": "Seatbelt / Safety belt", "meaning_vi": "Dây an toàn", "note_vi": "Bắt buộc thắt suốt hành trình" },
+        { "term": "Before the bus moves", "meaning_vi": "Trước khi xe lăn bánh", "note_vi": "Mốc thời gian kiểm tra an toàn" }
+      ],
+      "policy_cultural_notes": [
+        "Theo quy định các trường quốc tế, xe tuyệt đối không di chuyển nếu học sinh chưa ngồi vào ghế và thắt dây an toàn.",
+        "Nếu học sinh quên thẻ RFID, trợ lý chủ động đánh dấu thủ công trên danh sách/ứng dụng để đảm bảo không sót trẻ."
+      ],
+      "policy_cultural_notes_en": [
+        "Under international school policy, the bus must never move until every student is seated with their seatbelt fastened.",
+        "If a student forgets their RFID card, manually mark them present on the register/app so no child is missed."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời câu hỏi: Phụ huynh nhận thông báo bằng cách nào? Khi nào trợ lý kiểm tra dây an toàn?",
+        "step1_en": "Answer the questions: How does the parent receive a notification? When does the assistant check the seatbelt?",
+        "step2": "Ghép cụm: 'Tap your ___' với 'RFID card'; 'Fasten your ___' với 'seatbelt'.",
+        "step2_en": "Match the phrases: 'Tap your ___' with 'RFID card'; 'Fasten your ___' with 'seatbelt'.",
+        "step3": "Luyện nói mẫu câu khẳng định quy định: 'Everyone must wear a seatbelt before the bus moves.'",
+        "step3_en": "Practice stating the rule clearly: 'Everyone must wear a seatbelt before the bus moves.'",
+        "step4": "Đóng vai: Học sinh quên thẻ ở nhà, trợ lý trấn an phụ huynh rằng mình sẽ điểm danh thủ công.",
+        "step4_en": "Roleplay: A student forgot their RFID card at home; reassure the parent that you will mark attendance manually."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết 1 ghi chú ngắn (2 câu) nhắc phụ huynh cho bé mang theo thẻ RFID và luôn thắt dây an toàn trên xe.",
+        "prompt_en": "Write a short note (2 sentences) reminding a parent to help their child bring the RFID card and keep their seatbelt fastened.",
+        "hints": ["Please remind [Student] to bring...", "tap the RFID card", "fasten the seatbelt"],
+        "sample_answer_en": "Hello Mr. Lee, please remind Mia to bring her RFID card tomorrow morning so she can tap it when boarding. Also, we always help her fasten her seatbelt before the bus moves."
+      }
+    },
+    {
+      "unit_number": 3,
+      "level": 1,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 3: Nhắc nhở nhẹ nhàng về giờ có mặt & Quy tắc chờ 2 phút",
+      "title_en": "Morning Punctuality & 2-Minute Waiting Rule",
+      "context_vi": "Phụ huynh đưa học sinh ra điểm đón sát giờ xe rời đi. Trợ lý đón bé lên xe và nhắc nhẹ quy định có mặt sớm 5 phút vì xe chỉ chờ tối đa 2 phút.",
+      "goal_vi": "Nhắc nhở quy định giờ giấc một cách lịch sự, không gây căng thẳng trước mặt trẻ.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Brown! Good morning, Leo!", "vi": "Chào buổi sáng chị Brown! Chào Leo nhé!" },
+        { "speaker": "Parent", "en": "Good morning! Sorry we are a bit late today.", "vi": "Chào bạn! Xin lỗi hôm nay chúng tôi hơi trễ một chút." },
+        { "speaker": "Bus Assistant", "en": "No problem, he is just in time. Please hop on, Leo.", "vi": "Không sao ạ, bé vừa kịp giờ. Leo lên xe nhé con." },
+        { "speaker": "Parent", "en": "Thank you. Will the bus arrive at school on time?", "vi": "Cảm ơn bạn. Xe có đến trường đúng giờ không?" },
+        { "speaker": "Bus Assistant", "en": "Yes, we will. Just a gentle reminder, please be here 5 minutes early tomorrow, as the bus can only wait 2 minutes.", "vi": "Dạ có ạ. Xin nhắc nhẹ chị ngày mai mình có mặt sớm 5 phút nhé, vì xe chỉ có thể chờ tối đa 2 phút thôi ạ." },
+        { "speaker": "Parent", "en": "Got it, we will be on time tomorrow. Have a nice day!", "vi": "Tôi hiểu rồi, ngày mai chúng tôi sẽ đúng giờ. Chúc bạn một ngày tốt lành!" }
+      ],
+      "vocabulary": [
+        { "term": "Just in time", "meaning_vi": "Vừa kịp lúc", "note_vi": "Giúp phụ huynh yên tâm khi chạy ra sát giờ" },
+        { "term": "A gentle reminder", "meaning_vi": "Một lời nhắc nhẹ", "note_vi": "Cụm từ mở đầu mềm mỏng khi nhắc nội quy" },
+        { "term": "5 minutes early", "meaning_vi": "Sớm 5 phút", "note_vi": "Mốc thời gian chuẩn phụ huynh cần có mặt trước giờ đón" },
+        { "term": "Wait for 2 minutes", "meaning_vi": "Chờ tối đa 2 phút", "note_vi": "Giới hạn chờ để không ảnh hưởng toàn tuyến" }
+      ],
+      "policy_cultural_notes": [
+        "Xe buýt không thể chờ lâu hơn 1-2 phút tại mỗi điểm vì sẽ làm trễ giờ vào lớp của tất cả học sinh khác trên tuyến.",
+        "Nếu học sinh ra trễ và lỡ xe, phụ huynh có trách nhiệm tự đưa con đến trường."
+      ],
+      "policy_cultural_notes_en": [
+        "The bus cannot wait longer than 1–2 minutes at each stop, as delays affect arrival time for all students on the route.",
+        "If a student arrives late and misses the bus, the parent is responsible for bringing their child to school."
+      ],
+      "practice_4_steps": {
+        "step1": "Tìm thông tin: Phụ huynh cần có mặt sớm mấy phút? Xe chờ tối đa bao lâu?",
+        "step1_en": "Find the details: How many minutes early should parents arrive? How long can the bus wait at most?",
+        "step2": "Điền từ: 'Just a ___ reminder, please be here 5 minutes ___ tomorrow.'",
+        "step2_en": "Fill in the blanks: 'Just a ___ reminder, please be here 5 minutes ___ tomorrow.'",
+        "step3": "Luyện ngữ điệu nhẹ nhàng với câu xin lỗi và câu nhắc nhở.",
+        "step3_en": "Practice a polite, gentle tone when replying to an apology and giving the reminder.",
+        "step4": "Đóng vai: Phụ huynh ra trễ lần thứ hai trong tuần, trợ lý nhắc lại quy định một cách lịch sự.",
+        "step4_en": "Roleplay: A parent arrives late for the second time this week; politely remind them of the waiting rule."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn nhắc nhẹ (2–3 câu) gửi phụ huynh về việc có mặt trước giờ đón 5 phút vì xe chỉ chờ tối đa 2 phút.",
+        "prompt_en": "Write a polite reminder message (2-3 sentences) asking parents to be at the bus stop 5 minutes early due to the 2-minute waiting rule.",
+        "hints": ["gentle reminder", "5 minutes prior to / early", "can only wait 2 minutes"],
+        "sample_answer_en": "Good morning, Mrs. Brown. Just a gentle reminder to please be at the bus stop 5 minutes early tomorrow, as the bus can only wait up to 2 minutes to stay on schedule."
+      }
+    },
+    {
+      "unit_number": 4,
+      "level": 1,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 4: Bàn giao học sinh tận tay buổi chiều & Chào tạm biệt",
+      "title_en": "Hand-to-Hand Afternoon Drop-off",
+      "context_vi": "Buổi chiều xe về đến điểm trả, trợ lý xuống xe hỗ trợ bé mang cặp sách, nhắc đi phía sau xe an toàn và bàn giao tận tay cho phụ huynh.",
+      "goal_vi": "Thực hiện đúng quy trình bàn giao tận tay cho học sinh tiểu học/mầm non và nhắc quy tắc an toàn khi rời xe.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good afternoon, Mrs. Kim! Here is Mia with her school bag.", "vi": "Chào buổi chiều chị Kim! Em bàn giao bé Mia và cặp sách của bé ạ." },
+        { "speaker": "Parent", "en": "Good afternoon! Thank you for bringing her home safely.", "vi": "Chào bạn! Cảm ơn bạn đã đưa bé về an toàn." },
+        { "speaker": "Bus Assistant", "en": "You’re welcome. Mia, please tap your card to check out.", "vi": "Dạ không có gì ạ. Mia ơi, con quẹt thẻ để xác nhận xuống xe nhé." },
+        { "speaker": "Parent", "en": "Does she have all her belongings?", "vi": "Bé đã mang đủ đồ dùng cá nhân chưa bạn?" },
+        { "speaker": "Bus Assistant", "en": "Yes, her water bottle and lunch box are in her bag. Please walk behind the bus if you cross the street.", "vi": "Dạ đủ rồi ạ, bình nước và hộp cơm ở trong cặp. Nếu qua đường, chị và bé đi cẩn thận phía sau lưng xe nhé." },
+        { "speaker": "Parent", "en": "We will. See you tomorrow morning!", "vi": "Chúng tôi nhớ rồi. Hẹn gặp bạn sáng mai!" }
+      ],
+      "vocabulary": [
+        { "term": "Hand-to-hand", "meaning_vi": "Bàn giao tận tay", "note_vi": "Bắt buộc với học sinh nhỏ (thường dưới 11 tuổi)" },
+        { "term": "Belongings", "meaning_vi": "Đồ dùng cá nhân", "note_vi": "Cặp, bình nước, hộp cơm, áo khoác" },
+        { "term": "Walk behind the bus", "meaning_vi": "Đi phía sau xe buýt", "note_vi": "Tránh điểm mù phía trước đầu xe" },
+        { "term": "Check out", "meaning_vi": "Xác nhận xuống xe", "note_vi": "Quẹt thẻ hoặc đánh dấu vào sổ trả học sinh" }
+      ],
+      "policy_cultural_notes": [
+        "Luôn xuống xe cùng học sinh nhỏ, kiểm tra đủ hành lý và bàn giao trực tiếp cho phụ huynh/người giám hộ trước khi xe rời đi.",
+        "Không bao giờ để trẻ băng qua đầu xe buýt; luôn hướng dẫn đi phía sau xe hoặc chờ xe chạy hẳn mới qua đường."
+      ],
+      "policy_cultural_notes_en": [
+        "Always step off the bus with young students, check their belongings, and hand them over directly to a parent or guardian before leaving.",
+        "Never let children cross in front of the bus; always guide them to walk behind the bus or wait until the bus drives away."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Trợ lý kiểm tra những đồ vật gì cho bé Mia? Khi qua đường cần đi phía nào của xe?",
+        "step1_en": "Answer: Which items did the assistant check for Mia? Which side of the bus should they walk on when crossing?",
+        "step2": "Điền từ: 'Please walk ___ the bus if you ___ the street.'",
+        "step2_en": "Fill in the blanks: 'Please walk ___ the bus if you ___ the street.'",
+        "step3": "Luyện nói câu bàn giao: 'Here is [Name] with [his/her] school bag and water bottle.'",
+        "step3_en": "Practice the handover line: 'Here is [Name] with [his/her] school bag and water bottle.'",
+        "step4": "Đóng vai: Trả học sinh tại điểm dừng đối diện nhà, trợ lý hỗ trợ bé và phụ huynh qua đường an toàn.",
+        "step4_en": "Roleplay: Drop off a student at a stop across the street and guide the parent and child safely."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết 1 đoạn xác nhận bàn giao (2 câu) gửi phụ huynh sau khi đã trao bé tận tay cho người nhà và nhắc bé đi phía sau xe.",
+        "prompt_en": "Write a short confirmation (2 sentences) noting hand-to-hand drop-off to a family member and reminding the child to walk behind the bus.",
+        "hints": ["dropped off safely", "handed over to...", "walk behind the bus"],
+        "sample_answer_en": "Good afternoon, Mr. Kim. Leo was dropped off safely and handed over to his grandmother at 4:15 PM, and we reminded him to walk carefully behind the bus."
+      }
+    },
+    {
+      "unit_number": 5,
+      "level": 1,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 5: Chia sẻ ngắn một điểm tích cực của học sinh trong ngày",
+      "title_en": "Sharing Positive Updates About the Student",
+      "context_vi": "Khi bàn giao học sinh buổi chiều, trợ lý chủ động khen ngợi một hành động ngoan của bé trên xe để tạo mối quan hệ tích cực với phụ huynh.",
+      "goal_vi": "Áp dụng nguyên tắc 'chia sẻ tin tốt, không chỉ báo lỗi' bằng các câu khen ngắn gọn, chân thành.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good afternoon, Mr. Davis! Noah had a great ride today.", "vi": "Chào buổi chiều anh Davis! Hôm nay Noah đi xe rất ngoan ạ." },
+        { "speaker": "Parent", "en": "Oh, really? That’s wonderful to hear!", "vi": "Ồ thật sao? Nghe vậy thật tuyệt!" },
+        { "speaker": "Bus Assistant", "en": "Yes, he fastened his seatbelt right away and helped a younger student with his bag.", "vi": "Dạ vâng, bé tự thắt dây an toàn ngay và còn giúp một em nhỏ xách cặp nữa ạ." },
+        { "speaker": "Parent", "en": "I’m so proud of him! Thank you for telling me.", "vi": "Tôi tự hào về con quá! Cảm ơn bạn đã chia sẻ nhé." },
+        { "speaker": "Bus Assistant", "en": "You’re welcome. Have a lovely evening, Mr. Davis!", "vi": "Dạ không có gì ạ. Chúc anh Davis buổi tối vui vẻ!" }
+      ],
+      "vocabulary": [
+        { "term": "Had a great ride", "meaning_vi": "Có chuyến đi rất ngoan/vui", "note_vi": "Mở đầu tích cực khi trả học sinh" },
+        { "term": "Right away", "meaning_vi": "Ngay lập tức", "note_vi": "Khen trẻ tự giác thắt dây an toàn" },
+        { "term": "Help a younger student", "meaning_vi": "Giúp đỡ em nhỏ hơn", "note_vi": "Hành vi tốt cần khích lệ trên xe" },
+        { "term": "Proud of", "meaning_vi": "Tự hào về", "note_vi": "Phản hồi tích cực từ phụ huynh" }
+      ],
+      "policy_cultural_notes": [
+        "Tài liệu đào tạo trợ lý xe buýt khuyến khích chia sẻ tin tốt về học sinh với phụ huynh, không chỉ liên hệ khi có vi phạm.",
+        "Sự ghi nhận tích cực hằng ngày giúp phụ huynh tin tưởng và dễ hợp tác hơn khi có vấn đề phát sinh."
+      ],
+      "policy_cultural_notes_en": [
+        "Bus assistant training encourages sharing positive updates about students with parents, rather than only contacting them about issues.",
+        "Daily positive recognition builds parent trust and makes future cooperation much smoother."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Bé Noah đã làm hai việc tốt nào trên xe?",
+        "step1_en": "Answer: What two positive things did Noah do on the bus today?",
+        "step2": "Ghép câu: 'He ___ his seatbelt right away' / 'He ___ a younger student.'",
+        "step2_en": "Complete the sentences: 'He ___ his seatbelt right away' / 'He ___ a younger student.'",
+        "step3": "Thay thế bằng lời khen khác: 'He sat quietly' (Bé ngồi trật tự) hoặc 'He followed all bus rules' (Bé tuân thủ nội quy).",
+        "step3_en": "Substitute other praise phrases: 'He sat quietly' or 'He followed all bus rules.'",
+        "step4": "Đóng vai: Trợ lý khen một học sinh lớp 1 hôm nay không còn khóc khi lên xe.",
+        "step4_en": "Roleplay: Praise a Grade 1 student to their parent for boarding the bus happily without crying today."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết 2 câu chia sẻ một điểm tích cực của học sinh trong chuyến xe hôm nay để tạo thiện cảm với phụ huynh.",
+        "prompt_en": "Write 2 sentences sharing a positive update about a student's behavior on the bus today.",
+        "hints": ["did a great job today", "helped a younger student / sat quietly", "Thank you for..."],
+        "sample_answer_en": "Hello Mrs. Davis, Tom did a great job on the bus today! He fastened his seatbelt right away and helped a younger student find a seat."
+      }
+    },
+    {
+      "unit_number": 6,
+      "level": 1,
+      "channel": "Qua điện thoại",
+      "title_vi": "Bài 6: Gọi điện xác nhận khi học sinh vắng mặt buổi sáng",
+      "title_en": "Confirming Morning Student Absence",
+      "context_vi": "Xe đến điểm đón buổi sáng nhưng không thấy học sinh ra sau 2 phút chờ. Trợ lý gọi nhanh cho phụ huynh để xác nhận xem bé nghỉ học hay gia đình tự đưa đi.",
+      "goal_vi": "Thực hiện cuộc gọi ngắn (6 câu) xác minh trạng thái học sinh để ghi chính xác vào danh sách điểm danh.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Wilson. This is Lan from School Bus 03.", "vi": "Chào buổi sáng chị Wilson. Em là Lan, trợ lý xe buýt số 03 ạ." },
+        { "speaker": "Parent", "en": "Hi Lan, good morning!", "vi": "Chào Lan, buổi sáng tốt lành!" },
+        { "speaker": "Bus Assistant", "en": "We are at your bus stop now, but we don’t see Liam. Is he taking the bus this morning?", "vi": "Xe đang ở điểm đón nhà mình nhưng chưa thấy bé Liam. Sáng nay bé có đi xe buýt không ạ?" },
+        { "speaker": "Parent", "en": "Oh, sorry! Liam has a fever today, so he is staying home.", "vi": "Ôi, xin lỗi bạn! Hôm nay Liam bị sốt nên bé nghỉ ở nhà." },
+        { "speaker": "Bus Assistant", "en": "I’m sorry to hear that. I will mark him absent on the bus list. Hope he feels better soon!", "vi": "Dạ em rất tiếc khi nghe vậy. Em sẽ đánh dấu bé vắng trên danh sách xe ạ. Chúc bé mau khỏe!" },
+        { "speaker": "Parent", "en": "Thank you, Lan. Goodbye!", "vi": "Cảm ơn Lan. Tạm biệt bạn!" }
+      ],
+      "vocabulary": [
+        { "term": "This is [Name] from Bus...", "meaning_vi": "Tôi là [Tên] từ xe buýt số...", "note_vi": "Câu xưng danh chuẩn khi gọi điện" },
+        { "term": "Taking the bus", "meaning_vi": "Đi xe buýt", "note_vi": "Hỏi xác nhận bé có đi xe lượt đó không" },
+        { "term": "Mark [him/her] absent", "meaning_vi": "Đánh dấu vắng mặt", "note_vi": "Cập nhật danh sách điểm danh gửi văn phòng" },
+        { "term": "Feel better soon", "meaning_vi": "Chúc mau khỏe", "note_vi": "Câu hỏi thăm tinh tế khi trẻ bị ốm" }
+      ],
+      "policy_cultural_notes": [
+        "Trợ lý cần đánh dấu rõ lý do vắng trên danh sách và chuyển lại cho văn phòng trường ngay khi xe đến cổng trường.",
+        "Nhắc phụ huynh khi có thời gian phù hợp: nếu con nghỉ học hoặc tự đưa đón, vui lòng báo trước cho điều phối viên/giáo viên."
+      ],
+      "policy_cultural_notes_en": [
+        "Mark the absence reason clearly on the bus register and submit it to the school office as soon as the bus arrives at school.",
+        "When appropriate, kindly remind parents to notify the coordinator or teacher in advance if their child will be absent or driven privately."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Vì sao Liam không ra điểm đón? Trợ lý sẽ cập nhật danh sách như thế nào?",
+        "step1_en": "Answer: Why wasn't Liam at the stop? How will the assistant update the bus list?",
+        "step2": "Điền từ: 'Is he ___ the bus this morning?' / 'I will ___ him absent.'",
+        "step2_en": "Fill in the blanks: 'Is he ___ the bus this morning?' / 'I will ___ him absent.'",
+        "step3": "Luyện nói câu mở đầu cuộc gọi rõ ràng, rành mạch.",
+        "step3_en": "Practice delivering the opening phone greeting clearly and politely.",
+        "step4": "Đóng vai: Phụ huynh báo hôm nay bố đưa bé đi học bằng ô tô riêng, chiều bé vẫn về bằng xe buýt.",
+        "step4_en": "Roleplay: A parent says dad is driving the child to school this morning, but the child will still take the afternoon bus."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn ngắn (2–3 câu) xác nhận học sinh không có mặt tại điểm đón buổi sáng sau khi xe đã chờ 2 phút.",
+        "prompt_en": "Write a short SMS (2-3 sentences) to check if a student is absent after waiting 2 minutes at the morning stop.",
+        "hints": ["arrived at [Stop] at [Time]", "waited 2 minutes", "Please let us know if [Student] is absent today."],
+        "sample_answer_en": "Good morning, Mrs. Clark. Bus 08 arrived at Gate B at 7:15 AM and waited 2 minutes, but we did not see Anna. Please let us know if she is absent today."
+      }
+    }
+  ],
+  "end_of_level_test": {
+    "title_en": "Level 1 Final Assessment: Daily Routines & Boarding/Drop-off",
+    "title_vi": "Bài kiểm tra cuối Cấp độ 1: Giao tiếp hằng ngày & Thủ tục đón trả",
+    "passing_score_en": "Minimum 8/10 multiple-choice correct plus completed dialogue & writing tasks",
+    "passing_score": "Tối thiểu 8/10 câu trắc nghiệm và hoàn thành đủ bài hội thoại + bài viết",
+    "multiple_choice": [
+      { "id": "L1-MC1", "question_en": "Under standard international school bus policy, what is the maximum time a morning bus can wait for a late student at a stop?", "question_vi": "Theo quy định phổ biến tại các trường quốc tế, xe buýt buổi sáng có thể chờ học sinh đến trễ tối đa bao lâu tại điểm đón?", "options": ["A. 5 minutes", "B. 2 minutes", "C. 10 minutes", "D. Wait until the parent calls"], "correct": "B", "explanation_en": "International school bus rules specify waiting no more than 2 minutes in the morning to keep the whole route on schedule.", "explanation_vi": "Quy định xe buýt trường quốc tế nêu rõ xe không thể chờ quá 2 phút vào buổi sáng để đảm bảo đúng giờ cho cả tuyến." },
+      { "id": "L1-MC2", "question_en": "When a student boards a bus equipped with a smart-card reader, what should the assistant remind them to do at the door?", "question_vi": "Khi học sinh lên xe có trang bị hệ thống thẻ thông minh, trợ lý cần nhắc bé làm gì ngay tại cửa xe?", "options": ["A. Tap your RFID card", "B. Show your passport", "C. Open the window", "D. Run to the back seat"], "correct": "A", "explanation_en": "Students tap their RFID card on the reader when boarding and exiting so the system sends automatic alerts to parents.", "explanation_vi": "Học sinh quẹt thẻ RFID lên đầu đọc khi lên và xuống xe để hệ thống gửi thông báo tự động cho phụ huynh." },
+      { "id": "L1-MC3", "question_en": "After getting off the afternoon bus, which direction should students be guided to walk for safety?", "question_vi": "Sau khi xuống xe buýt buổi chiều để đi vào nhà, học sinh cần được nhắc đi theo hướng nào để đảm bảo an toàn?", "options": ["A. Walk closely in front of the bus", "B. Run straight across the street immediately", "C. Walk carefully behind the bus", "D. Stand next to the bus wheels to wait for friends"], "correct": "C", "explanation_en": "Safety policy requires walking behind the bus to avoid the driver's front blind spot.", "explanation_vi": "Quy định an toàn yêu cầu học sinh di chuyển cẩn thận về phía sau lưng xe để tránh điểm mù trước đầu xe." },
+      { "id": "L1-MC4", "question_en": "Which sentence is best to politely remind a parent to arrive 5 minutes earlier tomorrow?", "question_vi": "Câu nào sau đây phù hợp nhất để mở đầu lời nhắc nhẹ phụ huynh ra sớm 5 phút vào ngày hôm sau?", "options": ["A. You are always late!", "B. Just a gentle reminder, please be here 5 minutes early tomorrow.", "C. Don't come late again.", "D. The driver is angry at you."], "correct": "B", "explanation_en": "Starting with 'Just a gentle reminder' communicates policy politely while keeping a positive relationship.", "explanation_vi": "Cụm 'Just a gentle reminder' giúp truyền đạt quy định một cách lịch sự, giữ hòa khí với phụ huynh." },
+      { "id": "L1-MC5", "question_en": "Why should a bus assistant share a brief positive update about a student (Unit 5) right from Level 1?", "question_vi": "Vì sao trợ lý nên chia sẻ ngắn một điểm tích cực của học sinh (Bài 5) ngay ở Cấp độ 1?", "options": ["A. To build goodwill and a positive daily relationship with parents", "B. To extend the bus stop waiting time", "C. Because daily written reports are mandatory", "D. To replace taking attendance"], "correct": "A", "explanation_en": "Training guidelines recommend sharing good news to build trust and cooperation with parents.", "explanation_vi": "Tài liệu đào tạo trợ lý khuyến nghị chia sẻ cả tin tốt về trẻ giúp xây dựng niềm tin và sự hợp tác từ phụ huynh." },
+      { "id": "L1-MC6", "question_en": "How early should parents and students arrive at the morning bus stop before the scheduled pick-up time?", "question_vi": "Theo quy định của các trường quốc tế, phụ huynh và học sinh nên có mặt tại điểm đón buổi sáng trước giờ xe đến bao lâu?", "options": ["A. Right at the departure time", "B. At least 5 minutes before the scheduled time", "C. Up to 3 minutes late", "D. 15 minutes before the scheduled time"], "correct": "B", "explanation_en": "School bus handbooks require students and parents to be at the stop at least 5 minutes early.", "explanation_vi": "Các sổ tay xe buýt (VFIS, Liwa, BSGC) đều yêu cầu học sinh và phụ huynh có mặt tại điểm đón sớm ít nhất 5 phút để không làm trễ cả tuyến." },
+      { "id": "L1-MC7", "question_en": "Which English phrase is used to remind students to buckle up before the bus moves?", "question_vi": "Mẫu câu tiếng Anh nào dùng để nhắc học sinh thắt dây an toàn trước khi xe lăn bánh?", "options": ["A. Please open the window.", "B. Please fasten your seatbelt.", "C. Please stand up in the aisle.", "D. Please leave your bag here."], "correct": "B", "explanation_en": "'Fasten your seatbelt' is the standard phrase for buckling safety belts before departure.", "explanation_vi": "'Fasten your seatbelt' là cụm từ chuẩn để nhắc học sinh cài dây an toàn trước khi xe di chuyển." },
+      { "id": "L1-MC8", "question_en": "During the post-trip Child Check after all students have exited, what must the assistant and driver do?", "question_vi": "Theo quy trình kiểm tra cuối chuyến (Child Check), sau khi trả hết học sinh, trợ lý và tài xế bắt buộc phải làm gì?", "options": ["A. Lock the bus doors and take a break immediately", "B. Walk through and check every seat row to ensure no student or item is left behind", "C. Wait for a parent to call before checking", "D. Check only the front row seats"], "correct": "B", "explanation_en": "Safety protocol requires checking the entire bus after every trip to ensure no sleeping child or belonging is left behind.", "explanation_vi": "Quy trình an toàn yêu cầu kiểm tra kỹ toàn bộ xe sau mỗi chuyến để đảm bảo không sót học sinh (nhất là trẻ ngủ quên) hoặc đồ cá nhân." },
+      { "id": "L1-MC9", "question_en": "When the bus is approaching a stop but has not come to a complete stop yet, what should students do?", "question_vi": "Khi xe buýt đang tiến vào điểm dừng nhưng chưa dừng hẳn, học sinh cần được nhắc nhở như thế nào?", "options": ["A. Stand up and line up by the door", "B. Stay seated with seatbelts fastened until the bus stops completely", "C. Open the window and wave to parents", "D. Walk up to sit next to the driver"], "correct": "B", "explanation_en": "Students may only unbuckle and leave their seats once the bus has fully stopped and the assistant signals.", "explanation_vi": "Học sinh chỉ được tháo dây an toàn và rời khỏi ghế ngồi khi xe đã dừng hẳn và có hiệu lệnh của trợ lý." },
+      { "id": "L1-MC10", "question_en": "If a family lives in a narrow alley or dead-end street, where will the school bus pick up and drop off the student?", "question_vi": "Nếu nhà phụ huynh nằm trong ngõ nhỏ hoặc đường cụt, xe buýt sẽ đón và trả học sinh ở đâu?", "options": ["A. The bus attempts to reverse right up to the house door", "B. At the alley entrance on the main road or the nearest designated bus stop", "C. Parents decide a new daily stop themselves", "D. The student walks to school alone"], "correct": "B", "explanation_en": "School policies state that families living in narrow alleys meet the bus at the main-road entrance or nearest designated stop.", "explanation_vi": "Theo quy định trường quốc tế (như BVIS Hanoi), nếu nhà ở trong ngõ nhỏ/đường cụt, phụ huynh đưa con ra đầu ngõ tiếp giáp đường lớn." }
+    ],
+    "dialogue_completion": [
+      { "id": "L1-DC1", "prompt_vi": "Hoàn thành câu nhắc thắt dây an toàn trước khi xe chạy:", "sentence": "Please sit down and ______ your seatbelt before the bus moves.", "answer": "fasten", "explanation_vi": "Động từ chuẩn dùng với dây an toàn là 'fasten your seatbelt'." },
+      { "id": "L1-DC2", "prompt_vi": "Hoàn thành câu xác nhận học sinh vắng mặt buổi sáng qua điện thoại:", "sentence": "We waited 2 minutes at the stop, so please let us know if Leo is ______ today.", "answer": "absent", "explanation_vi": "'absent' nghĩa là vắng mặt / nghỉ học." }
+    ],
+    "writing_tasks": [
+      { "id": "L1-W1", "task_vi": "Viết 1 tin nhắn (2–3 câu) gửi phụ huynh khi xe đã đến điểm đón buổi sáng, chờ 2 phút nhưng không thấy học sinh đâu.", "sample_answer_en": "Good morning, Mrs. Smith. Bus 06 arrived at your stop at 7:20 AM and waited 2 minutes, but we did not see Mia. Please let us know if she is absent today. Thank you!" },
+      { "id": "L1-W2", "task_vi": "Viết 2 câu chào buổi chiều khi bàn giao tận tay một học sinh dưới 11 tuổi cho bà ngoại và khen bé hôm nay rất ngoan.", "sample_answer_en": "Good afternoon! Here is Leo, safely handed over to you. He did a great job on the bus today and kept his seatbelt fastened the whole trip." }
+    ]
+  }
+}

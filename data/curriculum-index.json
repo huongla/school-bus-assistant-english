@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "title_vi": "Giáo trình Tiếng Anh Giao tiếp Tình huống cho Trợ lý Xe buýt Trường Quốc tế",
+    "title_en": "Situational English Curriculum for International School Bus Assistants",
+    "version": "2.1",
+    "target_audience_vi": "Trợ lý xe buýt (Bus Assistant / Monitor / Supervisor) người Việt làm việc tại các trường quốc tế",
+    "methodology_vi": "Đàm thoại tình huống ngắn (5-10 câu/bài) kết hợp mô hình thực hành 4 bước và quy trình vận hành chuẩn của các trường quốc tế",
+    "total_levels": 4,
+    "total_units": 21,
+    "includes_writing_and_tests": true,
+    "total_mc_questions": 40
+  },
+  "levels_summary": [
+    {
+      "level": 1,
+      "name_vi": "Cấp độ 1: Cơ bản — Giao tiếp hằng ngày & Thủ tục đón trả",
+      "name_en": "Level 1: Basic — Daily Routines & Boarding/Drop-off",
+      "cefr_approx": "A1",
+      "goal_vi": "Sử dụng mẫu câu ngắn (5-6 câu) để chào hỏi phụ huynh, gọi tên học sinh, điểm danh, hướng dẫn quẹt thẻ RFID, thắt dây an toàn và bàn giao tận tay an toàn.",
+      "unit_count": 6,
+      "file": "level-1.json",
+      "mc_question_count": 10
+    },
+    {
+      "level": 2,
+      "name_vi": "Cấp độ 2: Trung cấp — Thay đổi lịch trình & Thắc mắc thường gặp",
+      "name_en": "Level 2: Intermediate — Schedule Changes & Common Inquiries",
+      "cefr_approx": "A2",
+      "goal_vi": "Giao tiếp rõ ràng (6-8 câu), đặc biệt qua điện thoại, về giờ xe đến dự kiến (ETA), xe trễ trên 15 phút, xác minh thẻ đón, đồ thất lạc, xe ngoại khóa (ASA) và nội quy trên xe.",
+      "unit_count": 6,
+      "file": "level-2.json",
+      "mc_question_count": 10
+    },
+    {
+      "level": 3,
+      "name_vi": "Cấp độ 3: Trung cấp nâng cao — Ranh giới thẩm quyền & Từ chối lịch sự",
+      "name_en": "Level 3: Upper-Intermediate — Boundaries & Polite Refusals",
+      "cefr_approx": "A2+-B1",
+      "goal_vi": "Từ chối khéo léo nhưng kiên quyết (7-9 câu) theo đúng quy định an toàn: không cho phụ huynh lên xe, không tự ý đổi điểm dừng/đi nhờ xe (play date), đưa trẻ về trường khi không có người đón và chuyển tiếp cho Điều phối viên.",
+      "unit_count": 4,
+      "file": "level-3.json",
+      "mc_question_count": 10
+    },
+    {
+      "level": 4,
+      "name_vi": "Cấp độ 4: Nâng cao — Hạ nhiệt xung đột & Tình huống khẩn cấp",
+      "name_en": "Level 4: Advanced — De-escalation & Emergency Protocols",
+      "cefr_approx": "B1",
+      "goal_vi": "Sử dụng ngôn ngữ bình tĩnh, đồng cảm và chính xác (8-10 câu) khi phụ huynh bức xúc, trao đổi tế nhị về hành vi của trẻ, thông báo học sinh ốm/say xe, hỗ trợ học sinh có nhu cầu đặc biệt và xử lý sự cố/hỏng xe.",
+      "unit_count": 5,
+      "file": "level-4.json",
+      "mc_question_count": 10
+    }
+  ],
+  "addons_file": "curriculum-addons.json"
+}

@@ -1,0 +1,282 @@
+{
+  "level": 4,
+  "name_vi": "Cấp độ 4: Nâng cao — Hạ nhiệt xung đột & Tình huống khẩn cấp",
+  "name_en": "Level 4: Advanced — De-escalation & Emergency Protocols",
+  "cefr_approx": "B1",
+  "goal_vi": "Sử dụng ngôn ngữ bình tĩnh, đồng cảm và chính xác (8-10 câu) khi phụ huynh bức xúc, trao đổi tế nhị về hành vi của trẻ, thông báo học sinh ốm/say xe, hỗ trợ học sinh có nhu cầu đặc biệt và xử lý sự cố/hỏng xe.",
+  "unit_count": 5,
+  "units": [
+    {
+      "unit_number": 17,
+      "level": 4,
+      "channel": "Tại cửa xe / Điện thoại",
+      "title_vi": "Bài 17: Hạ nhiệt khi phụ huynh bức xúc vì xe trễ hoặc hiểu nhầm lịch trình",
+      "title_en": "De-escalating an Upset Parent",
+      "context_vi": "Phụ huynh tức giận vì chờ xe lâu dưới trời nắng hoặc hiểu nhầm giờ đón mới. Trợ lý áp dụng quy trình hạ nhiệt 4 bước: Lắng nghe – Ghi nhận – Nêu giải pháp – Chuyển tiếp.",
+      "goal_vi": "Giữ bình tĩnh tuyệt đối, không tranh cãi hay phản ứng phòng thủ, biến cuộc đối đầu thành trao đổi xây dựng.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Why is the bus 20 minutes late again?! Nobody called me! This is unacceptable!", "vi": "Tại sao xe lại trễ 20 phút nữa rồi?! Không ai gọi báo cho tôi cả! Thật không thể chấp nhận được!" },
+        { "speaker": "Bus Assistant", "en": "I am listening, Mr. Miller. Please tell me what happened—did you not receive our message?", "vi": "Em đang lắng nghe đây ạ, anh Miller. Anh cho em hỏi chuyện gì xảy ra — anh chưa nhận được tin nhắn báo trễ phải không ạ?" },
+        { "speaker": "Parent", "en": "No, I didn’t! I’ve been standing here in the heat for 20 minutes!", "vi": "Không! Tôi đứng chờ ngoài trời nắng suốt 20 phút rồi!" },
+        { "speaker": "Bus Assistant", "en": "I understand why you are upset, and I sincerely apologize for the inconvenience.", "vi": "Em hiểu lý do anh bức xúc và thành thật xin lỗi anh vì sự bất tiện này ạ." },
+        { "speaker": "Bus Assistant", "en": "We had an unexpected road block today, and we sent an alert to the registered number. Let me help check if your contact number is updated.", "vi": "Hôm nay trên tuyến có đoạn đường bị chặn đột xuất và bộ phận đã gửi thông báo tới số điện thoại đăng ký. Để em kiểm tra lại xem số liên hệ của anh đã cập nhật đúng chưa nhé." },
+        { "speaker": "Parent", "en": "Oh, I changed my phone number last month.", "vi": "Ồ, tháng trước tôi mới đổi số điện thoại." },
+        { "speaker": "Bus Assistant", "en": "Thank you for letting me know. I will report this to our Transport Coordinator so they can update your new number right away.", "vi": "Cảm ơn anh đã báo lại. Em sẽ chuyển thông tin cho Điều phối viên để cập nhật số mới cho anh ngay hôm nay ạ." },
+        { "speaker": "Parent", "en": "Alright, thank you for checking that for me.", "vi": "Được rồi, cảm ơn bạn đã kiểm tra giúp tôi." }
+      ],
+      "vocabulary": [
+        { "term": "I am listening", "meaning_vi": "Em đang lắng nghe đây ạ", "note_vi": "Bước 1: Cho phụ huynh thấy mình tôn trọng họ" },
+        { "term": "I understand why you are upset", "meaning_vi": "Em hiểu lý do anh/chị bức xúc", "note_vi": "Bước 2: Ghi nhận cảm xúc, không cãi lại" },
+        { "term": "Sincerely apologize for the inconvenience", "meaning_vi": "Thành thật xin lỗi vì sự bất tiện", "note_vi": "Xin lỗi lịch sự về trải nghiệm" },
+        { "term": "Unexpected road block", "meaning_vi": "Đoạn đường bị chặn đột xuất", "note_vi": "Nêu lý do khách quan ngắn gọn" },
+        { "term": "Thank you for letting me know", "meaning_vi": "Cảm ơn anh/chị đã thông báo lại", "note_vi": "Chuyển hướng sang giải pháp" }
+      ],
+      "policy_cultural_notes": [
+        "Không ngắt lời, không lớn tiếng, không tỏ thái độ phòng thủ khi phụ huynh đang nóng giận.",
+        "Sau khi giải quyết xong ở điểm dừng, báo cáo lại sự việc trung thực cho quản lý để phòng ngừa tái diễn."
+      ],
+      "policy_cultural_notes_en": [
+        "Never interrupt, raise your voice, or become defensive when a parent is angry.",
+        "After resolving the stop, report the incident accurately to your supervisor to prevent repeat issues."
+      ],
+      "practice_4_steps": {
+        "step1": "Xác định 4 bước hạ nhiệt trong hội thoại: Lắng nghe – Ghi nhận – Giải thích khách quan – Giải pháp.",
+        "step1_en": "Identify the 4 de-escalation steps in the dialogue: Listen – Acknowledge – Explain objectively – Resolve.",
+        "step2": "Điền từ: 'I ___ why you are upset. Thank you for ___ me know.'",
+        "step2_en": "Fill in the blanks: 'I ___ why you are upset. Thank you for ___ me know.'",
+        "step3": "Luyện nói với giọng trầm, chậm và giữ ánh mắt tôn trọng.",
+        "step3_en": "Practice speaking in a calm, steady voice while maintaining respectful eye contact.",
+        "step4": "Đóng vai: Phụ huynh phàn nàn xe chạy qua trạm mà không dừng (do phụ huynh đứng khuất hoặc ra trễ), trợ lý hạ nhiệt và ghi nhận báo cáo.",
+        "step4_en": "Roleplay: A parent complains the bus passed their stop (due to standing out of sight or arriving late); de-escalate and log a report."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết đoạn phản hồi hạ nhiệt (3 câu) khi phụ huynh nhắn tin phàn nàn gay gắt về việc xe đến trễ nhiều ngày liên tiếp.",
+        "prompt_en": "Write a de-escalating reply (3 sentences) acknowledging a parent's frustration about repeated bus delays and escalating to the coordinator.",
+        "hints": ["I understand why you are upset", "thank you for sharing your feedback", "report this to our Transport Coordinator"],
+        "sample_answer_en": "I completely understand why you are frustrated about the delays, Mr. Roberts, and thank you for letting me know. I cannot adjust the route schedule myself, but I am reporting this immediately to our Transport Coordinator so they can follow up with you today."
+      }
+    },
+    {
+      "unit_number": 18,
+      "level": 4,
+      "channel": "Tại cửa xe / Điện thoại",
+      "title_vi": "Bài 18: Trao đổi tế nhị về hành vi của học sinh trên xe",
+      "title_en": "Communicating Tactfully About Student Behavior",
+      "context_vi": "Học sinh nhiều lần tháo dây an toàn hoặc trêu chọc bạn trên xe. Trợ lý trao đổi riêng, tế nhị với phụ huynh theo hướng tích cực, tránh đổ lỗi cho trẻ trước mặt phụ huynh.",
+      "goal_vi": "Trình bày sự việc khách quan, giữ thể diện cho học sinh và phối hợp với phụ huynh/nhà trường.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good afternoon, Mrs. Lee. May I have a quick word with you while Lucas is putting on his bag?", "vi": "Chào buổi chiều chị Lee. Em xin phép trao đổi nhanh với chị một chút trong lúc Lucas đeo cặp được không ạ?" },
+        { "speaker": "Parent", "en": "Sure, is everything alright?", "vi": "Được chứ, có chuyện gì vậy bạn?" },
+        { "speaker": "Bus Assistant", "en": "Lucas is usually very polite, and we appreciate him. Today, he had a little trouble keeping his seatbelt on during the ride.", "vi": "Lucas thường rất lễ phép và tụi em rất quý bé. Hôm nay trên đường về, bé hơi khó chịu một chút nên có tháo dây an toàn ra ạ." },
+        { "speaker": "Parent", "en": "Oh dear, I’m sorry about that. Did he listen when you reminded him?", "vi": "Ôi trời, xin lỗi bạn nhé. Khi bạn nhắc thì bé có nghe lời không?" },
+        { "speaker": "Bus Assistant", "en": "Yes, he buckled up after I reminded him. For his safety, could you please help remind him at home to stay buckled until the bus stops?", "vi": "Dạ có ạ, sau khi em nhắc thì bé đã thắt lại. Vì an toàn của con, nhờ chị ở nhà nhắc thêm giúp em là luôn giữ dây an toàn cho tới khi xe dừng hẳn nhé." },
+        { "speaker": "Parent", "en": "I definitely will talk to him tonight. Thank you for letting me know!", "vi": "Chắc chắn tối nay tôi sẽ nói chuyện với con. Cảm ơn bạn đã báo lại!" },
+        { "speaker": "Bus Assistant", "en": "Thank you for your support, Mrs. Lee. We will also note it gently for our routine log.", "vi": "Cảm ơn chị đã phối hợp ạ. Em cũng sẽ ghi chú nhẹ vào nhật ký chuyến xe theo quy trình." }
+      ],
+      "vocabulary": [
+        { "term": "Have a quick word", "meaning_vi": "Trao đổi nhanh một chút", "note_vi": "Xin phép nói riêng tế nhị" },
+        { "term": "Had a little trouble...", "meaning_vi": "Gặp chút khó khăn khi...", "note_vi": "Cách nói giảm nhẹ, không kết tội trẻ" },
+        { "term": "Buckled up", "meaning_vi": "Đã thắt dây an toàn", "note_vi": "Ghi nhận sự hợp tác của trẻ" },
+        { "term": "Your support", "meaning_vi": "Sự phối hợp/hỗ trợ của anh/chị", "note_vi": "Mời phụ huynh đồng hành cùng nhà trường" }
+      ],
+      "policy_cultural_notes": [
+        "Không bao giờ nói xấu, quát mắng hay đổ lỗi cho trẻ ngay trước mặt phụ huynh vì sẽ làm bùng phát mâu thuẫn.",
+        "Với các vi phạm nghiêm trọng hoặc lặp lại (bắt nạt, đánh nhau), lập Báo cáo sự cố (Incident Report) gửi nhà trường xử lý theo quy trình kỷ luật."
+      ],
+      "policy_cultural_notes_en": [
+        "Never criticize, scold, or blame a child in front of their parents, as this escalates conflict.",
+        "For serious or repeated violations (bullying, fighting), complete an Incident Report for school follow-up."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Trợ lý đã khen điểm gì trước khi góp ý? Trợ lý nhờ phụ huynh hỗ trợ việc gì?",
+        "step1_en": "Answer: What positive trait did the assistant mention first? What support did the assistant ask the parent for?",
+        "step2": "Điền từ: 'May I have a ___ word with you?' / 'Thank you for your ___.'",
+        "step2_en": "Fill in the blanks: 'May I have a ___ word with you?' / 'Thank you for your ___.'",
+        "step3": "Luyện cách nói 'Khen trước – Nêu hành vi khách quan – Nhờ phối hợp'.",
+        "step3_en": "Practice the 'Praise first – State behavior objectively – Ask for partnership' pattern.",
+        "step4": "Đóng vai: Hai học sinh trêu chọc nhau trên xe, trợ lý trao đổi riêng với phụ huynh khi trả trẻ.",
+        "step4_en": "Roleplay: Two students teased each other on the bus; speak privately and tactfully with the parent at drop-off."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết 1 đoạn ghi chú sự việc khách quan (Daily Bus Travel Form) về hành vi học sinh (không đổ lỗi, chỉ ghi sự thật đã quan sát).",
+        "prompt_en": "Write a factual, objective incident log entry (3 sentences) about a student's behavior on the bus without emotional blame.",
+        "hints": ["stood up while the bus was moving", "gave a verbal reminder", "reported to the Transport Coordinator"],
+        "sample_answer_en": "3:45 PM on Bus 09: Student A unfastened his seatbelt and stood in the aisle twice while the bus was moving. I gave two calm verbal reminders and he returned to his seat. Reported to the Transport Coordinator for school follow-up."
+      }
+    },
+    {
+      "unit_number": 19,
+      "level": 4,
+      "channel": "Qua điện thoại",
+      "title_vi": "Bài 19: Thông báo khi học sinh bị ốm, say xe hoặc chấn thương nhẹ",
+      "title_en": "Notifying Parents When a Child Is Unwell / Motion Sick",
+      "context_vi": "Trên xe buýt, một học sinh bị say xe, nôn nhẹ hoặc kêu đau bụng/sốt. Trợ lý sơ cứu cơ bản (đeo găng tay, chăm sóc bé), báo Điều phối viên và gọi thông báo cho phụ huynh.",
+      "goal_vi": "Báo tình trạng sức khỏe chính xác, trấn an phụ huynh và nêu rõ phương án chăm sóc/đón tiếp.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Hello Mrs. Brown, this is Lan from Bus 05. Please don’t worry, Leo is safe with me.", "vi": "Xin chào chị Brown, em là Lan ở xe buýt số 05 ạ. Chị đừng lo lắng nhé, bé Leo đang an toàn cùng em." },
+        { "speaker": "Parent", "en": "Oh, what happened to Leo?", "vi": "Ồ, có chuyện gì với Leo vậy bạn?" },
+        { "speaker": "Bus Assistant", "en": "Leo felt motion sick and threw up a little just now. I have cleaned him up and given him some water.", "vi": "Bé Leo bị say xe và vừa bị nôn một chút ạ. Em đã lau sạch cho bé và cho bé uống chút nước lọc rồi." },
+        { "speaker": "Parent", "en": "Poor him! Is he feeling better now?", "vi": "Thương con quá! Giờ bé đỡ hơn chưa bạn?" },
+        { "speaker": "Bus Assistant", "en": "Yes, he is resting quietly at the front seat near me. I have already informed our Transport Office and the School Nurse.", "vi": "Dạ đỡ rồi ạ, bé đang ngồi nghỉ ở hàng ghế đầu ngay cạnh em. Em đã báo cho Văn phòng Xe và Y tá trường rồi ạ." },
+        { "speaker": "Parent", "en": "Thank you for taking care of him! Will the nurse check him at school?", "vi": "Cảm ơn bạn đã chăm sóc con! Tới trường y tá sẽ kiểm tra cho bé chứ?" },
+        { "speaker": "Bus Assistant", "en": "Yes, the School Nurse will meet us at the gate and check his temperature right away. We will update you shortly.", "vi": "Dạ đúng rồi ạ, Y tá trường sẽ đón ở cổng và kiểm tra thân nhiệt cho bé ngay. Tụi em sẽ cập nhật lại cho chị sớm nhé." }
+      ],
+      "vocabulary": [
+        { "term": "Motion sick", "meaning_vi": "Say xe", "note_vi": "Tình trạng thường gặp ở học sinh nhỏ" },
+        { "term": "Threw up / Vomited", "meaning_vi": "Bị nôn/trớ", "note_vi": "Cần đeo găng tay bảo hộ khi xử lý" },
+        { "term": "School Nurse", "meaning_vi": "Y tá trường học", "note_vi": "Đầu mối tiếp nhận học sinh ốm khi xe tới trường" },
+        { "term": "Resting quietly", "meaning_vi": "Đang nghỉ ngơi yên tĩnh", "note_vi": "Giúp phụ huynh an tâm" },
+        { "term": "Check his temperature", "meaning_vi": "Kiểm tra thân nhiệt", "note_vi": "Bước kiểm tra sốt theo quy trình y tế" }
+      ],
+      "policy_cultural_notes": [
+        "Luôn mở đầu bằng câu trấn an ('Please don't worry, [Name] is safe with me').",
+        "Khi xử lý chất nôn/máu, trợ lý phải đeo găng tay bảo hộ từ bộ sơ cứu/body fluid kit và rửa tay sạch sẽ."
+      ],
+      "policy_cultural_notes_en": [
+        "Always start with reassurance ('Please don't worry, [Name] is safe with me').",
+        "When handling vomit or blood, always wear protective gloves from the body-fluid kit and wash hands thoroughly afterward."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Bé Leo gặp vấn đề gì? Trợ lý đã làm những bước nào để chăm sóc bé?",
+        "step1_en": "Answer: What happened to Leo? What steps did the assistant take to care for him?",
+        "step2": "Điền từ: 'Please don’t ___, Leo is ___ with me.' / 'I have already informed the School ___.'",
+        "step2_en": "Fill in the blanks: 'Please don’t ___, Leo is ___ with me.' / 'I have already informed the School ___.'",
+        "step3": "Luyện đọc mạch lạc các thông tin y tế cơ bản.",
+        "step3_en": "Practice delivering basic medical update details clearly and calmly.",
+        "step4": "Đóng vai: Học sinh bị va đầu nhẹ vào thành ghế khi xe phanh gấp, trợ lý chườm lạnh và báo phụ huynh cùng Y tá.",
+        "step4_en": "Roleplay: A student bumps their head lightly when the bus brakes; apply a cold pack and inform the parent and School Nurse."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn/báo cáo ngắn (3 câu) gửi Điều phối viên & Y tế trường khi một học sinh bị say xe và nôn trên xe.",
+        "prompt_en": "Write a brief report message (3 sentences) to the Transport Coordinator and School Nurse when a student feels motion sick on the bus.",
+        "hints": ["feeling unwell / motion sick", "provided a sick bag and water / basic care", "please have the school nurse meet us"],
+        "sample_answer_en": "Urgent update from Bus 03: Mia is feeling motion sick and vomited once. I wore protective gloves, helped her clean up, and she is resting calmly in the front seat. Please have the School Nurse meet us at Gate 1."
+      }
+    },
+    {
+      "unit_number": 20,
+      "level": 4,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 20: Giao tiếp với phụ huynh có con cần hỗ trợ đặc biệt (SEN / IEP)",
+      "title_en": "Communicating with Parents of Special Needs Students",
+      "context_vi": "Đón học sinh có nhu cầu hỗ trợ đặc biệt (SEN) sử dụng áo đai an toàn (safety vest) hoặc xe lăn, hoặc nhạy cảm với tiếng ồn.",
+      "goal_vi": "Thể hiện sự tôn trọng, bảo mật thông tin và phối hợp chặt chẽ với phụ huynh về thiết bị an toàn.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Patel! Good morning, Ethan! I’m ready to help Ethan board the bus.", "vi": "Chào buổi sáng chị Patel! Chào Ethan nhé! Em sẵn sàng hỗ trợ Ethan lên xe rồi ạ." },
+        { "speaker": "Parent", "en": "Good morning! Ethan is wearing his safety vest today, as agreed in his plan.", "vi": "Chào buổi sáng! Hôm nay Ethan đã mặc sẵn áo đai an toàn như trong kế hoạch hỗ trợ của con." },
+        { "speaker": "Bus Assistant", "en": "Thank you for putting it on for him. Ethan, I am going to secure your safety straps now, okay?", "vi": "Cảm ơn chị đã mặc sẵn cho bé. Ethan ơi, cô sẽ cài dây đai an toàn cho con nhé, được không con?" },
+        { "speaker": "Parent", "en": "He is a bit sensitive to loud noises this morning, so he has his headphones on.", "vi": "Sáng nay con hơi nhạy cảm với tiếng ồn nên bé có đeo tai nghe chống ồn." },
+        { "speaker": "Bus Assistant", "en": "Noted, Mrs. Patel. I will seat him in a quiet front row and keep an eye on him during the ride.", "vi": "Dạ em đã ghi nhận chị Patel. Em sẽ xếp bé ngồi hàng ghế đầu yên tĩnh và để mắt tới bé suốt chuyến đi ạ." },
+        { "speaker": "Parent", "en": "Thank you for being so patient and kind with him!", "vi": "Cảm ơn bạn đã luôn kiên nhẫn và nhẹ nhàng với con!" },
+        { "speaker": "Bus Assistant", "en": "It’s my pleasure, Mrs. Patel. We will take good care of Ethan!", "vi": "Dạ đó là trách nhiệm và niềm vui của em ạ. Tụi em sẽ chăm sóc Ethan thật chu đáo!" }
+      ],
+      "vocabulary": [
+        { "term": "Safety vest", "meaning_vi": "Áo đai an toàn", "note_vi": "Phụ huynh mặc sẵn cho trẻ trước khi lên xe" },
+        { "term": "Secure the straps", "meaning_vi": "Cài/cố định dây đai", "note_vi": "Luôn báo trước cho trẻ biết mình sắp làm gì" },
+        { "term": "Sensitive to loud noises", "meaning_vi": "Nhạy cảm với tiếng ồn lớn", "note_vi": "Đặc điểm thường gặp ở trẻ SEN" },
+        { "term": "Quiet front row", "meaning_vi": "Hàng ghế đầu yên tĩnh", "note_vi": "Vị trí dễ quan sát và ít xóc/ồn" },
+        { "term": "Keep an eye on", "meaning_vi": "Để mắt quan tâm", "note_vi": "Thể hiện sự chăm sóc sát sao" }
+      ],
+      "policy_cultural_notes": [
+        "Bảo mật tuyệt đối thông tin về tình trạng khuyết tật và hành vi của học sinh; không bàn tán trước mặt phụ huynh hay học sinh khác.",
+        "Luôn nói cho học sinh biết mình chuẩn bị làm gì trước khi chạm vào dây đai hoặc xe lăn của trẻ."
+      ],
+      "policy_cultural_notes_en": [
+        "Keep student disability and behavioral plans strictly confidential; never discuss them in front of other parents or students.",
+        "Always explain calmly to the child what you are about to do before touching their safety straps or wheelchair."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Phụ huynh đã chuẩn bị gì cho Ethan? Trợ lý xếp bé ngồi ở đâu?",
+        "step1_en": "Answer: What did Ethan's parent prepare for him? Where did the assistant seat him?",
+        "step2": "Điền từ: 'I am going to ___ your safety straps now.' / 'He is ___ to loud noises.'",
+        "step2_en": "Fill in the blanks: 'I am going to ___ your safety straps now.' / 'He is ___ to loud noises.'",
+        "step3": "Luyện nói nhẹ nhàng, rõ ràng khi giao tiếp với trẻ và phụ huynh SEN.",
+        "step3_en": "Practice speaking gently and clearly when assisting SEN students and their parents.",
+        "step4": "Đóng vai: Hỗ trợ cố định 4 điểm xe lăn và xác nhận phanh xe lăn đã khóa trước khi phụ huynh rời đi.",
+        "step4_en": "Roleplay: Secure a 4-point wheelchair tie-down and confirm the wheelchair brakes are locked before the parent leaves."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết ghi chú bàn giao ca cho trợ lý thay thế (Sub-attendant) về nhu cầu hỗ trợ đặc biệt (áo đai an toàn/xe lăn) của học sinh, đảm bảo bảo mật.",
+        "prompt_en": "Write a confidential handover note (3 sentences) for a substitute attendant regarding a student's safety vest and boarding needs.",
+        "hints": ["confidentiality / IEP", "requires a safety vest / wheelchair tie-down", "explain before assisting"],
+        "sample_answer_en": "Confidential Handover Note (Bus 02): Student B in Row 2 uses a 5-point safety vest per his IEP. Please check that the chest clip is secure and always explain your actions calmly before adjusting his straps. Never leave him unattended at drop-off."
+      }
+    },
+    {
+      "unit_number": 21,
+      "level": 4,
+      "channel": "Qua điện thoại",
+      "title_vi": "Bài 21: Thông báo khẩn cấp khi xe gặp sự cố kỹ thuật hoặc va chạm nhẹ",
+      "title_en": "Emergency Protocol: Bus Breakdown or Minor Accident",
+      "context_vi": "Xe buýt bị hỏng giữa đường hoặc va chạm nhẹ. Tài xế tấp vào lề an toàn, bật đèn cảnh báo và đặt tam giác phản quang; trợ lý giữ học sinh bình tĩnh, gọi điều phối viên bố trí xe thay thế (trong vòng 30 phút) và cập nhật cho phụ huynh.",
+      "goal_vi": "Truyền đạt thông tin khẩn cấp chính xác, bình tĩnh: Trạng thái an toàn – Vị trí – Xe thay thế – Giờ dự kiến.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Hello Mr. Taylor, this is Minh, Bus Assistant on Bus 05. First, please know that Emma and all students are completely safe.", "vi": "Xin chào anh Taylor, em là Minh, trợ lý xe buýt số 05. Trước hết xin báo để anh yên tâm là bé Emma và tất cả học sinh đều hoàn toàn an toàn ạ." },
+        { "speaker": "Parent", "en": "Thank goodness! What happened?", "vi": "May quá! Có chuyện gì xảy ra vậy bạn?" },
+        { "speaker": "Bus Assistant", "en": "Our bus had a mechanical breakdown near Phu My Bridge. The driver has parked safely on the side of the road.", "vi": "Dạ xe bị sự cố kỹ thuật gần cầu Phú Mỹ. Bác tài đã cho xe tấp vào lề đường an toàn rồi ạ." },
+        { "speaker": "Parent", "en": "Are the children still on the bus?", "vi": "Các cháu vẫn đang ngồi trên xe chứ?" },
+        { "speaker": "Bus Assistant", "en": "Yes, they are seated with seatbelts on, and I am keeping them calm. If needed, we are ready to move to a safe waiting area.", "vi": "Dạ các bé vẫn ngồi yên, thắt dây an toàn và em đang trấn an các bé. Nếu cần thiết, tụi em đã sẵn sàng đưa các bé sang khu vực chờ an toàn." },
+        { "speaker": "Parent", "en": "When will another bus arrive?", "vi": "Khi nào có xe khác tới đón vậy bạn?" },
+        { "speaker": "Bus Assistant", "en": "Our Transport Coordinator has arranged a replacement bus. It will reach us within 20 minutes, so afternoon drop-off will be about 30 minutes late.", "vi": "Điều phối viên đã bố trí xe thay thế rồi ạ. Xe sẽ tới nơi trong vòng 20 phút nữa, nên giờ trả học sinh chiều nay sẽ trễ khoảng 30 phút." },
+        { "speaker": "Parent", "en": "Okay, safety comes first. Thank you for updating me right away!", "vi": "Được rồi, an toàn là trên hết. Cảm ơn bạn đã cập nhật ngay cho tôi!" }
+      ],
+      "vocabulary": [
+        { "term": "Completely safe", "meaning_vi": "Hoàn toàn an toàn", "note_vi": "Từ khóa bắt buộc phải nói đầu tiên" },
+        { "term": "Mechanical breakdown", "meaning_vi": "Sự cố hỏng hóc kỹ thuật", "note_vi": "Mô tả chính xác nguyên nhân xe dừng" },
+        { "term": "Parked safely on the side", "meaning_vi": "Đỗ an toàn sát lề đường", "note_vi": "Khẳng định vị trí xe đã an toàn" },
+        { "term": "Replacement bus", "meaning_vi": "Xe buýt thay thế", "note_vi": "Xe dự phòng được điều đến hỗ trợ" },
+        { "term": "Safety comes first", "meaning_vi": "An toàn là trên hết", "note_vi": "Nguyên tắc chung của nhà trường và phụ huynh" }
+      ],
+      "policy_cultural_notes": [
+        "Trong mọi sự cố/tai nạn, ưu tiên số 1 là giữ học sinh bình tĩnh; chỉ sơ tán khỏi xe (ra vị trí cách ít nhất 30-100m) khi có nguy cơ cháy, rò rỉ nhiên liệu hoặc mất an toàn giao thông.",
+        "Phối hợp chặt chẽ với Điều phối viên: cung cấp chính xác số xe, vị trí, số học sinh trên xe và tình trạng chấn thương (nếu có)."
+      ],
+      "policy_cultural_notes_en": [
+        "In any breakdown or minor accident, priority #1 is keeping students calm; evacuate at least 30–100m away only if there is fire, fuel leak, or traffic danger.",
+        "Coordinate closely with the Transport Coordinator: report exact bus number, location, student headcount, and any injuries."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Câu đầu tiên trợ lý nói để trấn an là gì? Xe thay thế sẽ tới trong bao lâu?",
+        "step1_en": "Answer: What is the very first reassuring line the assistant says? How soon will the replacement bus arrive?",
+        "step2": "Điền từ: 'Our bus had a ___ breakdown.' / 'Our Coordinator has arranged a ___ bus.'",
+        "step2_en": "Fill in the blanks: 'Our bus had a ___ breakdown.' / 'Our Coordinator has arranged a ___ bus.'",
+        "step3": "Luyện nói rõ ràng 4 thông tin: An toàn – Nguyên nhân/Vị trí – Xe thay thế – Giờ dự kiến.",
+        "step3_en": "Practice stating all 4 key details clearly: Safety – Cause/Location – Replacement bus – New ETA.",
+        "step4": "Đóng vai: Xe bị va chạm nhẹ ở ngã tư, không ai bị thương, trợ lý gọi báo nhanh cho phụ huynh.",
+        "step4_en": "Roleplay: The bus has a minor fender-bender at an intersection with no injuries; call a parent promptly with an update."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn thông báo khẩn (3–4 câu) gửi phụ huynh khi xe gặp sự cố kỹ thuật, khẳng định mọi học sinh đều an toàn và xe thay thế đang đến.",
+        "prompt_en": "Write an emergency parent update (3-4 sentences) during a bus breakdown, confirming all students are safe and a replacement bus is on the way.",
+        "hints": ["mechanical issue / breakdown", "all students are safe and calm", "replacement bus within 30 minutes"],
+        "sample_answer_en": "Important Update from Bus 07: Our bus has stopped safely due to a minor mechanical issue on Nguyen Van Linh Street. Please be assured that all students are safe, seated, and supervised. A replacement bus is on the way and will arrive within 20-30 minutes."
+      }
+    }
+  ],
+  "end_of_level_test": {
+    "title_en": "Level 4 Final Assessment: De-escalation & Emergency Protocols",
+    "title_vi": "Bài kiểm tra cuối Cấp độ 4: Hạ nhiệt xung đột & Tình huống khẩn cấp",
+    "passing_score_en": "Minimum 8/10 multiple-choice correct plus completed dialogue & writing tasks",
+    "passing_score": "Tối thiểu 8/10 câu trắc nghiệm và hoàn thành đủ bài hội thoại + bài viết",
+    "multiple_choice": [
+      { "id": "L4-MC1", "question_en": "In the 4-step de-escalation process when a parent is very upset, what is the very first step?", "question_vi": "Trong quy trình 4 bước 'Ngôn ngữ hạ nhiệt' khi phụ huynh đang rất bức xúc, bước đầu tiên trợ lý cần làm là gì?", "options": ["A. Interrupt to explain immediately", "B. Listen actively without interrupting and keep a calm expression", "C. Argue back to defend yourself", "D. Turn around and walk away"], "correct": "B", "explanation_en": "Active listening and staying calm lower tension and keep the conversation constructive.", "explanation_vi": "Lắng nghe chủ động và giữ bình tĩnh giúp giảm căng thẳng và kiểm soát tình huống." },
+      { "id": "L4-MC2", "question_en": "When discussing a student's misbehavior on the bus, what must the assistant NEVER do?", "question_vi": "Khi trao đổi về hành vi chưa tốt của học sinh trên xe, trợ lý tuyệt đối KHÔNG nên làm gì?", "options": ["A. Record objective facts for the school", "B. Blame, criticize, or speak disrespectfully about the child in front of the parents", "C. Maintain a calm voice", "D. Forward details to the Transport Coordinator"], "correct": "B", "explanation_en": "Never criticize a child in front of their parents; document facts objectively and report to school.", "explanation_vi": "Không bao giờ chỉ trích trẻ trước mặt phụ huynh vì sẽ làm bùng phát xung đột; hãy ghi nhận sự thật và báo nhà trường." },
+      { "id": "L4-MC3", "question_en": "When a student vomits or bleeds on the bus, what protective action is mandatory before assisting?", "question_vi": "Khi học sinh bị nôn hoặc chảy máu trên xe, thao tác bảo hộ bắt buộc trước khi hỗ trợ là gì?", "options": ["A. Put on protective gloves and wash hands with soap afterward", "B. Use only regular paper tissues", "C. Open the door and ask the child to clean up alone", "D. Wait until reaching school before helping"], "correct": "A", "explanation_en": "Universal Precautions require wearing protective gloves whenever handling bodily fluids.", "explanation_vi": "Nguyên tắc phòng ngừa chuẩn (Universal Precautions) yêu cầu đeo găng tay bảo hộ khi tiếp xúc dịch cơ thể." },
+      { "id": "L4-MC4", "question_en": "For a student with an Individualized Education Plan (IEP) using special safety gear, which rule must you follow?", "question_vi": "Đối với học sinh có Kế hoạch Giáo dục Cá nhân (IEP) cần thiết bị hỗ trợ đặc biệt, trợ lý phải tuân thủ nguyên tắc nào?", "options": ["A. Share the child's story with other parents", "B. Maintain strict confidentiality, explain each step before touching straps, and follow CSRS rules", "C. Seat them on a regular seat to save time", "D. Ignore IEP instructions"], "correct": "B", "explanation_en": "Training standards emphasize confidentiality, gentle communication, and strict adherence to CSRS guidelines.", "explanation_vi": "Tài liệu đào tạo nhấn mạnh tính bảo mật (Confidentiality), sự nhạy cảm và tuân thủ đúng hệ thống giữ an toàn (CSRS)." },
+      { "id": "L4-MC5", "question_en": "When the bus breaks down on the road, what is the most critical message to tell parents first?", "question_vi": "Khi xe gặp sự cố hỏng máy trên đường, thông điệp quan trọng nhất cần báo ngay cho phụ huynh là gì?", "options": ["A. Technical details of the engine fault", "B. Confirm all students are safe, supervised, and a replacement bus is on the way", "C. Ask parents to walk into traffic to pick up children", "D. Do not notify anyone"], "correct": "B", "explanation_en": "Parents immediately need to know their child is safe, supervised, and how a replacement bus is arriving.", "explanation_vi": "Phụ huynh cần biết ngay con mình an toàn, có người giám sát và phương án xe thay thế." },
+      { "id": "L4-MC6", "question_en": "In an emergency requiring evacuation (such as fire or fuel leak), how far from the bus should students assemble?", "question_vi": "Trong tình huống khẩn cấp bắt buộc phải sơ tán học sinh khỏi xe (như cháy hoặc rò rỉ nhiên liệu), cần tập hợp học sinh ở vị trí an toàn cách xe tối thiểu bao xa?", "options": ["A. About 5 meters right beside the bus", "B. At least 100 meters (or 100 feet) away from the bus and clear of traffic", "C. Directly on the road in front of the bus", "D. 20 meters directly behind the bus"], "correct": "B", "explanation_en": "Safety rules require evacuating at least 100m/100ft away to a safe spot and taking attendance.", "explanation_vi": "Tài liệu an toàn (Taaleem/Kane ROE) quy định sơ tán học sinh đến điểm an toàn cách xe tối thiểu 100m/100ft và điểm danh theo danh sách." },
+      { "id": "L4-MC7", "question_en": "When writing an Incident Report about student behavior for management, what is the golden rule?", "question_vi": "Khi viết Báo cáo sự cố (Incident Report) về hành vi của học sinh để gửi quản lý, nguyên tắc quan trọng nhất là gì?", "options": ["A. Write personal opinions claiming the student is bad", "B. Record objective, accurate facts of exactly what the student said or did", "C. Omit important details to avoid trouble", "D. Write only the student's name without describing the event"], "correct": "B", "explanation_en": "Incident reports must be factual and objective, describing exact actions and words observed.", "explanation_vi": "Tài liệu đào tạo yêu cầu báo cáo sự cố phải ghi đúng sự thật, mô tả chính xác hành vi hoặc lời nói đã xảy ra." },
+      { "id": "L4-MC8", "question_en": "If the bus breaks down with NO fire or collision hazard, where should students stay while waiting for the replacement bus?", "question_vi": "Nếu xe gặp sự cố hỏng máy giữa đường nhưng KHÔNG có nguy cơ cháy nổ hay va chạm giao thông, học sinh nên ở đâu trong lúc chờ xe thay thế?", "options": ["A. Let students walk around on the sidewalk", "B. Keep students seated, buckled up, and calm inside the bus unless outside is clearly safer", "C. Ask nearby parents to take random students", "D. Open all bus doors wide"], "correct": "B", "explanation_en": "Keeping students seated on board protects them from passing traffic unless there is an external hazard.", "explanation_vi": "Việc giữ học sinh ngồi yên trên xe tránh rủi ro từ dòng xe cộ đang lưu thông bên ngoài, trừ khi có nguy cơ cháy/lật xe." },
+      { "id": "L4-MC9", "question_en": "When a student experiences a seizure on the bus, which action must the assistant NEVER take?", "question_vi": "Khi một học sinh bị co giật (seizure) trên xe buýt, thao tác nào trợ lý TUYỆT ĐỐI KHÔNG ĐƯỢC làm?", "options": ["A. Move nearby students away and clear hard objects", "B. Time the seizure and alert the driver/dispatch/medical team", "C. Force an object into the student's mouth or restrain their limbs", "D. Gently turn the child on their side and loosen tight collar clothing"], "correct": "C", "explanation_en": "First-aid protocols strictly forbid placing anything in the child's mouth or restraining seizure movements.", "explanation_vi": "Hướng dẫn sơ cứu của Kane ROE nghiêm cấm việc nhét bất kỳ vật gì vào giữa răng trẻ hoặc cố kìm giữ chuyển động khi trẻ đang co giật." },
+      { "id": "L4-MC10", "question_en": "For a special-needs student requiring a Safety Vest, who puts the vest on the child before morning boarding?", "question_vi": "Đối với học sinh có nhu cầu đặc biệt phải mặc áo đai an toàn (Safety Vest), ai là người mặc áo đai cho trẻ trước khi lên xe buổi sáng?", "options": ["A. The assistant puts it on during the route", "B. The parent or guardian puts the vest on before boarding; the assistant checks and secures the straps", "C. The bus driver puts it on the child", "D. The homeroom teacher sends it in the backpack"], "correct": "B", "explanation_en": "Parents put the safety vest on at home before boarding, and the assistant verifies and secures the straps.", "explanation_vi": "Theo hướng dẫn CSRS của Kane ROE, phụ huynh có trách nhiệm mặc sẵn áo đai an toàn cho trẻ trước khi lên xe." }
+    ],
+    "dialogue_completion": [
+      { "id": "L4-DC1", "prompt_vi": "Hoàn thành câu đồng cảm hạ nhiệt cảm xúc phụ huynh:", "sentence": "I am ______, Mr. Smith. I understand why you are upset about the delay.", "answer": "listening", "explanation_vi": "'I am listening' thể hiện sự tôn trọng và lắng nghe chủ động." },
+      { "id": "L4-DC2", "prompt_vi": "Hoàn thành câu trấn an phụ huynh khi xe gặp sự cố kỹ thuật:", "sentence": "Please be assured that all students are safe and a ______ bus is on the way.", "answer": "replacement", "explanation_vi": "'replacement bus' là xe buýt thay thế." }
+    ],
+    "writing_tasks": [
+      { "id": "L4-W1", "task_vi": "Viết 1 đoạn báo cáo sự cố khách quan (3 câu) vào Sổ hành trình về việc 2 học sinh cãi nhau trên xe (không dùng từ ngữ cảm tính).", "sample_answer_en": "4:05 PM on Bus 11: Two students in Row 4 argued loudly over a seat. I calmly intervened, separated them to different seats, and reminded both of the bus conduct rules. Incident logged and reported to the Transport Coordinator." },
+      { "id": "L4-W2", "task_vi": "Viết tin nhắn khẩn (3–4 câu) thông báo xe bị hỏng điều hòa/động cơ nhẹ phải dừng ven đường an toàn, học sinh ổn định và xe thay thế sẽ đến trong 20 phút.", "sample_answer_en": "Important Update from Bus 11: Our bus has pulled over safely due to a minor mechanical issue. All students are completely safe, seated, and calm under supervision. A replacement bus is on the way and will arrive within 20 minutes to continue the drop-off." }
+    ]
+  }
+}

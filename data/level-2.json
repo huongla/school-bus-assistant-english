@@ -1,0 +1,323 @@
+{
+  "level": 2,
+  "name_vi": "Cấp độ 2: Trung cấp — Thay đổi lịch trình & Thắc mắc thường gặp",
+  "name_en": "Level 2: Intermediate — Schedule Changes & Common Inquiries",
+  "cefr_approx": "A2",
+  "goal_vi": "Giao tiếp rõ ràng (6-8 câu), đặc biệt qua điện thoại, về giờ xe đến dự kiến (ETA), xe trễ trên 15 phút, xác minh thẻ đón, đồ thất lạc, xe ngoại khóa (ASA) và nội quy trên xe.",
+  "unit_count": 6,
+  "units": [
+    {
+      "unit_number": 7,
+      "level": 2,
+      "channel": "Qua điện thoại",
+      "title_vi": "Bài 7: Gọi điện báo phụ huynh khi xe trễ trên 15 phút",
+      "title_en": "Calling Parents About a Bus Delay (>15 Minutes)",
+      "context_vi": "Do kẹt xe hoặc mưa lớn, xe buýt dự kiến đến điểm đón/trả trễ hơn 15 phút. Theo quy định, trợ lý chủ động gọi điện báo phụ huynh giờ đến mới.",
+      "goal_vi": "Truyền đạt rõ nguyên nhân, thời gian trễ dự kiến và giờ đến điều chỉnh qua điện thoại.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Hello Mr. Miller, this is Minh, Bus Assistant on Bus 07.", "vi": "Xin chào anh Miller, em là Minh, trợ lý xe buýt số 07 ạ." },
+        { "speaker": "Parent", "en": "Hi Minh. Is everything okay with the bus?", "vi": "Chào Minh. Xe có ổn không bạn?" },
+        { "speaker": "Bus Assistant", "en": "Yes, everyone is safe. However, due to heavy traffic, our bus will be about 20 minutes late today.", "vi": "Dạ mọi người đều an toàn ạ. Tuy nhiên do kẹt xe nặng, hôm nay xe sẽ trễ khoảng 20 phút." },
+        { "speaker": "Parent", "en": "I see. What time do you expect to reach our stop?", "vi": "Tôi hiểu rồi. Dự kiến mấy giờ xe tới trạm nhà tôi?" },
+        { "speaker": "Bus Assistant", "en": "Our expected arrival time is 4:25 PM. I will send you a message when we are 5 minutes away.", "vi": "Giờ đến dự kiến là 4:25 chiều ạ. Em sẽ nhắn tin cho anh khi xe còn cách 5 phút nữa." },
+        { "speaker": "Parent", "en": "Thank you for calling and letting me know!", "vi": "Cảm ơn bạn đã gọi báo trước cho tôi nhé!" },
+        { "speaker": "Bus Assistant", "en": "Thank you for your patience, Mr. Miller. See you soon!", "vi": "Cảm ơn anh đã thông cảm và kiên nhẫn chờ đợi. Hẹn gặp anh lát nữa ạ!" }
+      ],
+      "vocabulary": [
+        { "term": "Due to heavy traffic", "meaning_vi": "Do kẹt xe/giao thông ùn tắc", "note_vi": "Lý do khách quan phổ biến nhất" },
+        { "term": "About 20 minutes late", "meaning_vi": "Trễ khoảng 20 phút", "note_vi": "Nêu khoảng thời gian ước tính cụ thể" },
+        { "term": "Expected arrival time", "meaning_vi": "Thời gian đến dự kiến", "note_vi": "Viết tắt là ETA" },
+        { "term": "5 minutes away", "meaning_vi": "Còn cách 5 phút nữa", "note_vi": "Mốc báo trước để phụ huynh ra điểm đón" },
+        { "term": "Thank you for your patience", "meaning_vi": "Cảm ơn sự kiên nhẫn của anh/chị", "note_vi": "Câu cảm ơn chuyên nghiệp khi có chậm trễ" }
+      ],
+      "policy_cultural_notes": [
+        "Quy định của nhiều trường quốc tế yêu cầu trợ lý gọi điện báo phụ huynh nếu xe trễ trên 15 phút (hoặc bộ phận CSKH báo nếu trễ trên 30 phút).",
+        "Luôn khẳng định ngay câu đầu 'everyone is safe' để phụ huynh không bị hoảng loạn khi thấy số xe gọi đến."
+      ],
+      "policy_cultural_notes_en": [
+        "Many international schools require the assistant to call parents if the bus is delayed more than 15 minutes (or Customer Service if over 30 minutes).",
+        "Always open with 'Everyone is safe' so parents do not panic when seeing a call from the bus."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Vì sao xe số 07 bị trễ? Giờ đến dự kiến là mấy giờ?",
+        "step1_en": "Answer: Why is Bus 07 delayed? What is the expected arrival time?",
+        "step2": "Điền từ: 'Due to heavy ___, our bus will be about 20 minutes ___.'",
+        "step2_en": "Fill in the blanks: 'Due to heavy ___, our bus will be about 20 minutes ___.'",
+        "step3": "Luyện nói trôi chảy cụm 'everyone is safe' và 'expected arrival time'.",
+        "step3_en": "Practice speaking fluently with the phrases 'everyone is safe' and 'expected arrival time'.",
+        "step4": "Đóng vai: Trời mưa ngập buổi sáng khiến xe trễ 15 phút, trợ lý gọi báo cho phụ huynh.",
+        "step4_en": "Roleplay: Heavy morning rain floods the road and delays the bus by 15 minutes; call a parent to update them."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn thông báo xe trễ hơn 15 phút do kẹt xe, nêu rõ giờ dự kiến đến mới (ETA) và lời xin lỗi lịch sự.",
+        "prompt_en": "Write a delay alert message (3 sentences) when the bus is more than 15 minutes late due to traffic, stating the new ETA.",
+        "hints": ["Due to heavy traffic", "more than 15 minutes late", "Estimated arrival time (ETA)"],
+        "sample_answer_en": "Dear Parents on Bus 12, due to heavy traffic on Nguyen Huu Tho Street, our bus will be about 20 minutes late today. Our estimated arrival time at your stop is 7:40 AM. Thank you for your patience!"
+      }
+    },
+    {
+      "unit_number": 8,
+      "level": 2,
+      "channel": "Qua điện thoại",
+      "title_vi": "Bài 8: Trả lời cuộc gọi phụ huynh hỏi vị trí xe (ETA)",
+      "title_en": "Answering Parent Calls About Bus Location & ETA",
+      "context_vi": "Phụ huynh sốt ruột gọi điện hỏi xe đang ở đâu và mấy giờ tới. Trợ lý kiểm tra lộ trình (không làm phân tâm tài xế) và báo lại vị trí, giờ dự kiến.",
+      "goal_vi": "Trả lời ngắn gọn, lịch sự vị trí hiện tại và thời gian dự kiến tới điểm dừng.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good afternoon, Bus 12, Linh speaking. How can I help you?", "vi": "Chào buổi chiều, xe số 12, em là Linh nghe ạ. Em có thể giúp gì cho anh/chị?" },
+        { "speaker": "Parent", "en": "Hi Linh, this is David, Mia’s dad. It’s raining heavily. Where is the bus now?", "vi": "Chào Linh, tôi là David, bố của Mia. Trời đang mưa to quá. Xe đang ở đâu rồi?" },
+        { "speaker": "Bus Assistant", "en": "We are on Nguyen Van Linh Street now, Mr. David. Traffic is moving slowly because of the rain.", "vi": "Dạ xe đang đi trên đường Nguyễn Văn Linh rồi ạ. Xe đang di chuyển chậm một chút do trời mưa." },
+        { "speaker": "Parent", "en": "Okay. What time will you arrive at our gate?", "vi": "Được rồi. Mấy giờ xe tới cổng khu nhà tôi?" },
+        { "speaker": "Bus Assistant", "en": "We have two stops before yours, so we should arrive around 4:15 PM.", "vi": "Dạ còn hai điểm dừng nữa là tới chỗ mình, nên xe sẽ tới khoảng 4:15 chiều ạ." },
+        { "speaker": "Parent", "en": "Got it, I’ll wait at the lobby. Thanks!", "vi": "Tôi hiểu rồi, tôi sẽ đứng chờ ở sảnh. Cảm ơn nhé!" },
+        { "speaker": "Bus Assistant", "en": "You’re welcome, Mr. David. See you shortly!", "vi": "Dạ không có gì ạ. Hẹn gặp anh chút nữa!" }
+      ],
+      "vocabulary": [
+        { "term": "Speaking", "meaning_vi": "Đang nghe máy", "note_vi": "Dùng sau tên mình khi nhấc điện thoại" },
+        { "term": "Moving slowly", "meaning_vi": "Di chuyển chậm", "note_vi": "Mô tả tình trạng giao thông" },
+        { "term": "Two stops before yours", "meaning_vi": "Còn hai trạm nữa mới tới trạm của anh/chị", "note_vi": "Giúp phụ huynh dễ ước lượng" },
+        { "term": "See you shortly", "meaning_vi": "Hẹn gặp lại trong chốc lát", "note_vi": "Kết thúc cuộc gọi lịch sự" }
+      ],
+      "policy_cultural_notes": [
+        "Không trao đổi điện thoại quá lâu làm ảnh hưởng đến việc quan sát học sinh trên xe; giữ cuộc gọi dưới 1 phút.",
+        "Nếu phụ huynh dùng ứng dụng GPS của trường, có thể nhắc nhẹ phụ huynh theo dõi thêm vị trí trực tiếp trên app."
+      ],
+      "policy_cultural_notes_en": [
+        "Keep phone calls brief (under 1 minute) so you remain focused on supervising students on the bus.",
+        "If the school offers a GPS bus tracking app, gently remind parents they can follow live bus location there."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Xe đang ở đường nào? Còn mấy điểm dừng nữa mới tới nhà Mia?",
+        "step1_en": "Answer: Which street is the bus on? How many stops remain before Mia's stop?",
+        "step2": "Điền từ: 'We have two ___ before yours, so we should ___ around 4:15 PM.'",
+        "step2_en": "Fill in the blanks: 'We have two ___ before yours, so we should ___ around 4:15 PM.'",
+        "step3": "Luyện cách mở đầu cuộc gọi chuẩn: 'Good afternoon, Bus [Number], [Name] speaking. How can I help you?'",
+        "step3_en": "Practice the standard phone greeting: 'Good afternoon, Bus [Number], [Name] speaking. How can I help you?'",
+        "step4": "Đóng vai: Phụ huynh gọi hỏi xem xe đã qua cầu chưa vào buổi sáng.",
+        "step4_en": "Roleplay: A parent calls in the morning to ask whether the bus has crossed the bridge yet."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn trả lời phụ huynh hỏi vị trí xe hiện tại và cam kết báo lại khi xe còn cách 5 phút.",
+        "prompt_en": "Write a reply message (2-3 sentences) updating a parent on the bus's current location and promising an update when 5 minutes away.",
+        "hints": ["currently on [Street]", "expected arrival time is...", "text you when we are 5 minutes away"],
+        "sample_answer_en": "Hi Mr. David, Bus 12 is currently passing Lotte Mart and traffic is moving slowly. Our expected arrival time is 4:25 PM, and I will text you when we are 5 minutes away."
+      }
+    },
+    {
+      "unit_number": 9,
+      "level": 2,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 9: Kiểm tra Thẻ đón & Giấy tờ khi có người đón thay",
+      "title_en": "Verifying Pick-up Card & Authorized Adult",
+      "context_vi": "Tại điểm trả buổi chiều, một người thân hoặc bảo mẫu lạ mặt ra đón học sinh. Trợ lý kiểm tra danh sách ủy quyền, thẻ đón (Pick-up Card) hoặc giấy tờ tùy thân (ID) trước khi bàn giao.",
+      "goal_vi": "Thực hiện quy trình xác minh danh tính người đón thay một cách lịch sự nhưng chặt chẽ.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Good afternoon! Are you here to pick up Leo?", "vi": "Chào buổi chiều! Anh/chị ra đón bé Leo phải không ạ?" },
+        { "speaker": "Parent", "en": "Yes, I’m his aunt. Leo’s mom is in a meeting today.", "vi": "Đúng rồi, tôi là dì của bé. Hôm nay mẹ Leo đang họp." },
+        { "speaker": "Bus Assistant", "en": "May I see your Student Pick-up Card or your ID card, please?", "vi": "Xin phép cho em kiểm tra Thẻ đón học sinh hoặc giấy tờ tùy thân của chị được không ạ?" },
+        { "speaker": "Parent", "en": "Sure, here is my ID card. Leo’s mom also emailed the school this morning.", "vi": "Được chứ, đây là thẻ căn cước của tôi. Sáng nay mẹ Leo cũng đã gửi email báo trường rồi." },
+        { "speaker": "Bus Assistant", "en": "Thank you. Let me check your name on our authorized list.", "vi": "Dạ cảm ơn chị. Để em đối chiếu tên chị trên danh sách người được ủy quyền." },
+        { "speaker": "Bus Assistant", "en": "Yes, your name is on the updated list! Here is Leo. Please sign here to confirm.", "vi": "Dạ đúng tên chị trong danh sách cập nhật rồi ạ! Em bàn giao bé Leo. Chị ký xác nhận giúp em ở đây nhé." },
+        { "speaker": "Parent", "en": "No problem. Thank you for being so careful!", "vi": "Không vấn đề gì. Cảm ơn bạn đã cẩn thận nhé!" }
+      ],
+      "vocabulary": [
+        { "term": "Pick-up Card", "meaning_vi": "Thẻ đón học sinh", "note_vi": "Thẻ có ảnh học sinh do trường cấp" },
+        { "term": "ID card", "meaning_vi": "Giấy tờ tùy thân (CCCD/Hộ chiếu)", "note_vi": "Dùng đối chiếu khi quên thẻ đón" },
+        { "term": "Authorized list", "meaning_vi": "Danh sách người được ủy quyền", "note_vi": "Danh sách do phụ huynh đăng ký với trường" },
+        { "term": "Sign here to confirm", "meaning_vi": "Ký xác nhận tại đây", "note_vi": "Lưu hồ sơ khi người đón thay nhận trẻ" }
+      ],
+      "policy_cultural_notes": [
+        "Tuyệt đối không giao trẻ cho người lạ không có tên trong danh sách ủy quyền hoặc chưa được văn phòng trường xác nhận.",
+        "Nếu người đón không có thẻ và không có tên trên danh sách, giữ bé trên xe và gọi ngay cho Điều phối viên/phụ huynh để xác minh."
+      ],
+      "policy_cultural_notes_en": [
+        "Never release a child to anyone not listed on the authorized pick-up list or unconfirmed by the school office.",
+        "If the person has neither a Pick-up Card nor a name on the authorized list, keep the child safely on the bus and call the Coordinator/parent immediately."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Người ra đón bé Leo là ai? Trợ lý đã kiểm tra những gì trước khi bàn giao bé?",
+        "step1_en": "Answer: Who came to pick up Leo? What did the assistant check before handing him over?",
+        "step2": "Điền từ: 'May I see your Student ___ or your ___ card, please?'",
+        "step2_en": "Fill in the blanks: 'May I see your Student ___ or your ___ card, please?'",
+        "step3": "Luyện câu hỏi lịch sự: 'May I see... please?' và 'Let me check your name on our authorized list.'",
+        "step3_en": "Practice polite verification phrases: 'May I see... please?' and 'Let me check your name on our authorized list.'",
+        "step4": "Đóng vai: Người đón quên mang theo cả thẻ đón lẫn ID, trợ lý giữ bé an toàn và gọi xác nhận với phụ huynh.",
+        "step4_en": "Roleplay: The pick-up adult forgot both the Pick-up Card and ID; keep the child safe and call the parent to verify."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết ghi chú vào Sổ theo dõi (Daily Bus Travel Record) khi có người đón thay xuất trình Thẻ đón (Pick-up Card) và CMND/CCCD hợp lệ.",
+        "prompt_en": "Write a short log entry (2 sentences) confirming that an authorized adult showed the Pick-up Card and ID at drop-off.",
+        "hints": ["authorized adult", "verified Pick-up Card and ID", "handed over safely at [Time]"],
+        "sample_answer_en": "4:20 PM at Stop 3: Student Mia was collected by her aunt (authorized adult). Both the Student Pick-up Card and her ID were verified before handover."
+      }
+    },
+    {
+      "unit_number": 10,
+      "level": 2,
+      "channel": "Tại cửa xe / Điện thoại",
+      "title_vi": "Bài 10: Xử lý đồ thất lạc hoặc bỏ quên trên xe buýt",
+      "title_en": "Handling Lost & Found Items on the Bus",
+      "context_vi": "Phụ huynh hỏi về chiếc áo khoác hoặc bình nước con bỏ quên trên xe hôm trước. Trợ lý kiểm tra, xác nhận món đồ có ghi tên hay không và hẹn trả lại.",
+      "goal_vi": "Hỏi đặc điểm nhận dạng, báo tình trạng món đồ và hẹn cách trả lại rõ ràng.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Excuse me, did you find a blue jacket on the bus yesterday?", "vi": "Xin lỗi, hôm qua bạn có thấy chiếc áo khoác màu xanh dương trên xe không?" },
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Brown. Let me check our Lost and Found box.", "vi": "Chào buổi sáng chị Brown. Để em kiểm tra hộp đồ thất lạc trên xe ạ." },
+        { "speaker": "Parent", "en": "It has Leo’s name tag inside the collar.", "vi": "Áo có gắn nhãn tên của Leo ở bên trong cổ áo đấy." },
+        { "speaker": "Bus Assistant", "en": "Yes, here it is! We found it during our post-trip check yesterday.", "vi": "Dạ đây rồi ạ! Em tìm thấy áo lúc kiểm tra cuối chuyến hôm qua." },
+        { "speaker": "Parent", "en": "Oh, thank goodness! I was worried he lost it.", "vi": "Ôi, may quá! Tôi cứ lo con làm mất rồi." },
+        { "speaker": "Bus Assistant", "en": "No worries! I will give it to Leo when he gets off at school, or hand it to him this afternoon.", "vi": "Không sao đâu ạ! Em sẽ đưa lại cho Leo khi bé xuống xe ở trường, hoặc gửi bé mang về chiều nay." },
+        { "speaker": "Parent", "en": "That’s great. Thank you very much!", "vi": "Thế thì tốt quá. Cảm ơn bạn rất nhiều!" }
+      ],
+      "vocabulary": [
+        { "term": "Lost and Found", "meaning_vi": "Bộ phận/hộp đồ thất lạc", "note_vi": "Nơi lưu giữ đồ bỏ quên" },
+        { "term": "Name tag / Label", "meaning_vi": "Nhãn ghi tên", "note_vi": "Giúp nhận dạng đồ của học sinh nhanh chóng" },
+        { "term": "Post-trip check", "meaning_vi": "Kiểm tra xe cuối chuyến", "note_vi": "Bước bắt buộc kiểm tra sót trẻ và đồ đạc" },
+        { "term": "Hand it to [him/her]", "meaning_vi": "Trao tận tay cho bé", "note_vi": "Đảm bảo đồ về đúng chủ" }
+      ],
+      "policy_cultural_notes": [
+        "Sau mỗi chuyến xe, trợ lý phải đi dọc xe kiểm tra cả học sinh ngủ quên lẫn đồ dùng bỏ lại.",
+        "Đồ có ghi tên sẽ được trả trực tiếp cho học sinh/giáo viên chủ nhiệm; đồ không ghi tên sẽ chuyển về phòng Lost & Found của trường."
+      ],
+      "policy_cultural_notes_en": [
+        "After every trip, walk down the aisle to check all seats for both sleeping students and forgotten belongings.",
+        "Labeled items are returned directly to the student or homeroom teacher; unlabeled items are turned in to the school's Lost & Found office."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Phụ huynh tìm món đồ gì? Nhờ đâu trợ lý xác nhận đúng đồ của Leo?",
+        "step1_en": "Answer: What item is the parent looking for? How did the assistant confirm it belongs to Leo?",
+        "step2": "Điền từ: 'We found it during our ___ check yesterday.' / 'Let me check our ___ box.'",
+        "step2_en": "Fill in the blanks: 'We found it during our ___ check yesterday.' / 'Let me check our ___ box.'",
+        "step3": "Luyện hỏi mô tả đồ vật: 'What color is it? Does it have a name tag?'",
+        "step3_en": "Practice asking for item details: 'What color is it? Does it have a name tag?'",
+        "step4": "Đóng vai: Không tìm thấy hộp bút trên xe, trợ lý hướng dẫn phụ huynh hỏi phòng Lost & Found của trường.",
+        "step4_en": "Roleplay: A pencil case is not on the bus; guide the parent to check with the school's Lost & Found office."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn báo phụ huynh về một món đồ bỏ quên (bình nước/áo khoác) tìm thấy sau chuyến xe và hẹn trả vào sáng hôm sau.",
+        "prompt_en": "Write a message (2-3 sentences) informing a parent about a lost item found on the bus and arranging to return it tomorrow morning.",
+        "hints": ["left a [item] on Bus...", "keeping it safely", "return it tomorrow morning"],
+        "sample_answer_en": "Hello Mrs. Miller, we found Leo's blue water bottle on Bus 04 after the afternoon trip. I am keeping it safely and will return it to him tomorrow morning."
+      }
+    },
+    {
+      "unit_number": 11,
+      "level": 2,
+      "channel": "Tại cửa xe / Điện thoại",
+      "title_vi": "Bài 11: Trao đổi về lịch học ngoại khóa (ASA) & Chuyến xe muộn",
+      "title_en": "After-School Activities (ASA) & Late Bus Schedule",
+      "context_vi": "Phụ huynh hỏi vì sao hôm nay con về trễ hơn hoặc hỏi đăng ký cho con đi chuyến xe ngoại khóa (ASA / Late Bus).",
+      "goal_vi": "Giải thích sự khác nhau giữa chuyến xe thường và chuyến xe ASA, đồng thời xác nhận lịch đăng ký.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Hi! Today Mia has an After-School Activity. Can she take the 4:10 PM late bus?", "vi": "Chào bạn! Hôm nay Mia có lớp ngoại khóa sau giờ học. Bé có thể đi chuyến xe muộn lúc 4:10 chiều không?" },
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Kim. Has Mia already registered for the ASA bus with the school?", "vi": "Chào buổi sáng chị Kim. Chị đã đăng ký chuyến xe ngoại khóa ASA cho bé với nhà trường chưa ạ?" },
+        { "speaker": "Parent", "en": "Yes, we registered online last week for Tuesdays and Thursdays.", "vi": "Rồi, tuần trước tôi đã đăng ký trực tuyến cho thứ Ba và thứ Năm." },
+        { "speaker": "Bus Assistant", "en": "Let me check. Yes, she is on the Tuesday ASA bus list!", "vi": "Để em kiểm tra ạ. Dạ đúng rồi, bé có tên trên danh sách xe ASA thứ Ba!" },
+        { "speaker": "Parent", "en": "Great. Will she drop off at the same stop?", "vi": "Tuyệt. Bé vẫn xuống ở điểm dừng cũ chứ?" },
+        { "speaker": "Bus Assistant", "en": "For the late bus, please note it stops at main collection points only. I will confirm your exact stop with the Transport Office.", "vi": "Dạ đối với xe muộn, xe chỉ trả ở một số điểm tập trung chính thôi ạ. Em sẽ kiểm tra lại điểm dừng chính xác của nhà mình với Văn phòng Xe buýt rồi báo chị nhé." }
+      ],
+      "vocabulary": [
+        { "term": "After-School Activity (ASA)", "meaning_vi": "Hoạt động ngoại khóa sau giờ học", "note_vi": "Còn gọi là CCA hoặc Clubs" },
+        { "term": "Late bus / ASA bus", "meaning_vi": "Chuyến xe buýt muộn", "note_vi": "Dành riêng cho học sinh đăng ký ngoại khóa" },
+        { "term": "Registered", "meaning_vi": "Đã đăng ký", "note_vi": "Phải đăng ký trước mới có chỗ trên xe muộn" },
+        { "term": "Main collection points", "meaning_vi": "Các điểm đón/trả tập trung chính", "note_vi": "Xe ASA thường dừng ít điểm hơn xe thường" }
+      ],
+      "policy_cultural_notes": [
+        "Học sinh không đăng ký ASA không được tự ý ở lại đi chuyến xe muộn vì ghế đã được sắp xếp trước.",
+        "Nếu câu lạc bộ kết thúc sau giờ chuyến xe cuối cùng của trường, phụ huynh phải tự thu xếp đón con."
+      ],
+      "policy_cultural_notes_en": [
+        "Students who are not registered for ASA may not ride the late bus unscheduled, as seating is pre-assigned.",
+        "If an activity ends after the school's final late bus departure, parents must arrange private pick-up."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Mia đăng ký đi xe muộn vào những ngày nào? Điểm trả của xe muộn có gì khác xe thường?",
+        "step1_en": "Answer: Which days is Mia registered for the late bus? How do late bus drop-off stops differ from regular routes?",
+        "step2": "Điền từ: 'Has Mia already ___ for the ASA bus?' / 'It stops at ___ collection points only.'",
+        "step2_en": "Fill in the blanks: 'Has Mia already ___ for the ASA bus?' / 'It stops at ___ collection points only.'",
+        "step3": "Luyện giải thích ngắn gọn quy định xe muộn.",
+        "step3_en": "Practice giving a brief, clear explanation of the late bus registration policy.",
+        "step4": "Đóng vai: Phụ huynh hỏi cho con đi xe muộn hôm nay dù chưa đăng ký trước, trợ lý giải thích quy định.",
+        "step4_en": "Roleplay: A parent asks to put their child on today's late bus without prior registration; explain the policy politely."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn xác nhận cho phụ huynh biết học sinh sẽ đi chuyến xe ngoại khóa muộn (ASA Late Bus) lúc 16:40 thay vì chuyến thường.",
+        "prompt_en": "Write a confirmation message (2-3 sentences) letting a parent know their child is scheduled on the 4:40 PM ASA late bus today.",
+        "hints": ["After-School Activity (ASA)", "late bus at 4:40 PM", "drop-off time will be around..."],
+        "sample_answer_en": "Good afternoon, Mr. Wilson. Just confirming that Sophia is attending her ASA club today and will take the 4:40 PM late bus. Expected drop-off at your stop is around 5:15 PM."
+      }
+    },
+    {
+      "unit_number": 12,
+      "level": 2,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 12: Nhắc phụ huynh quy định không ăn uống & Cất cặp sách an toàn",
+      "title_en": "No Eating/Drinking Policy & Bag Storage",
+      "context_vi": "Buổi sáng, phụ huynh đưa cho con hộp sữa hoặc bánh ăn sáng để mang lên xe ăn. Trợ lý nhắc nhẹ quy định chỉ uống nước lọc và giữ lối đi thông thoáng.",
+      "goal_vi": "Nhắc nhở quy định vệ sinh và an toàn (tránh hóc nghẹn, dị ứng, vấp ngã) một cách khéo léo.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Leo didn’t finish his breakfast. Can he eat this sandwich on the bus?", "vi": "Leo chưa ăn xong bữa sáng. Bé có thể mang bánh mì này lên xe ăn được không?" },
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Brown. I’m sorry, eating and drinking are not allowed on the school bus.", "vi": "Chào buổi sáng chị Brown. Em rất tiếc, quy định trên xe buýt không cho phép ăn uống ạ." },
+        { "speaker": "Parent", "en": "Oh, even water?", "vi": "Ồ, ngay cả nước lọc cũng không được sao?" },
+        { "speaker": "Bus Assistant", "en": "Bottled water is okay, ma’am. This rule is to keep the bus clean and prevent choking or allergies.", "vi": "Dạ nước lọc đóng chai thì được ạ. Quy định này để giữ xe sạch sẽ và phòng tránh sặc nghẹn hoặc dị ứng cho các bé khác." },
+        { "speaker": "Parent", "en": "I understand. Let’s put the sandwich in his lunch box then.", "vi": "Tôi hiểu rồi. Vậy để tôi cất bánh vào hộp cơm cho con." },
+        { "speaker": "Bus Assistant", "en": "Thank you for understanding! Leo, please put your bag under the seat so the aisle stays clear.", "vi": "Cảm ơn chị đã thông cảm ạ! Leo ơi, con để cặp dưới gầm ghế để lối đi thông thoáng nhé." }
+      ],
+      "vocabulary": [
+        { "term": "Not allowed", "meaning_vi": "Không được phép", "note_vi": "Cụm từ chuẩn nêu quy định" },
+        { "term": "Bottled water", "meaning_vi": "Nước lọc đóng chai", "note_vi": "Thức uống duy nhất thường được cho phép" },
+        { "term": "Choking / Allergies", "meaning_vi": "Hóc nghẹn / Dị ứng", "note_vi": "Lý do an toàn thuyết phục phụ huynh" },
+        { "term": "Keep the aisle clear", "meaning_vi": "Giữ lối đi thông thoáng", "note_vi": "Tránh vấp ngã và đảm bảo thoát hiểm" }
+      ],
+      "policy_cultural_notes": [
+        "Việc giải thích rõ lý do an toàn (tránh hóc khi xe xóc, tránh dị ứng thực phẩm của trẻ khác) giúp phụ huynh dễ chấp nhận hơn.",
+        "Không đặt cặp sách, nhạc cụ hoặc vật dụng chắn giữa lối đi trên xe."
+      ],
+      "policy_cultural_notes_en": [
+        "Explaining the safety reason clearly (choking hazards on moving buses and severe food allergies) helps parents accept the rule.",
+        "Never place backpacks, instruments, or items in the bus aisle."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Loại đồ uống nào được phép mang lên xe? Vì sao không được ăn trên xe?",
+        "step1_en": "Answer: Which drink is allowed on the bus? Why is eating not permitted?",
+        "step2": "Điền từ: 'This rule is to prevent ___ or ___.' / 'Keep the ___ clear.'",
+        "step2_en": "Fill in the blanks: 'This rule is to prevent ___ or ___.' / 'Keep the ___ clear.'",
+        "step3": "Luyện nói câu từ chối kèm lý do an toàn.",
+        "step3_en": "Practice politely declining food on board while explaining the safety reason.",
+        "step4": "Đóng vai: Học sinh cầm ly trà sữa/nước ngọt có ống hút lên xe, trợ lý trao đổi nhẹ nhàng với phụ huynh.",
+        "step4_en": "Roleplay: A student brings a cup of milk tea/soda onto the bus; speak gently with the parent about the water-only rule."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết lời nhắc lịch sự (2 câu) gửi phụ huynh về quy định không ăn uống trên xe (chỉ uống nước lọc) và giữ lối đi thông thoáng.",
+        "prompt_en": "Write a polite reminder (2 sentences) about the no-eating policy (water only) and keeping the bus aisle clear.",
+        "hints": ["eating and drinking are not permitted", "only bottled water is allowed", "keep the aisle clear"],
+        "sample_answer_en": "Dear Parents, as a friendly reminder, eating and drinking are not permitted on the bus—only bottled water is allowed. Please also remind your child to place their bag under the seat to keep the aisle clear."
+      }
+    }
+  ],
+  "end_of_level_test": {
+    "title_en": "Level 2 Final Assessment: Schedule Changes & Common Inquiries",
+    "title_vi": "Bài kiểm tra cuối Cấp độ 2: Thay đổi lịch trình & Thắc mắc thường gặp",
+    "passing_score_en": "Minimum 8/10 multiple-choice correct plus completed dialogue & writing tasks",
+    "passing_score": "Tối thiểu 8/10 câu trắc nghiệm và hoàn thành đủ bài hội thoại + bài viết",
+    "multiple_choice": [
+      { "id": "L2-MC1", "question_en": "When the school bus is expected to be more than 15 minutes late due to traffic, what should the assistant do?", "question_vi": "Khi xe buýt dự kiến trễ hơn 15 phút do kẹt xe, trợ lý cần làm gì theo quy trình?", "options": ["A. Keep driving silently to catch up", "B. Call or message parents with the updated schedule and new ETA", "C. Ask a student to call their parents", "D. Turn off the phone to concentrate"], "correct": "B", "explanation_en": "Policy requires notifying parents whenever traffic or another issue delays the bus by more than 15 minutes.", "explanation_vi": "Quy định nêu rõ nếu xe trễ hơn 15 phút vì tắc đường hoặc lý do khác, trợ lý cần liên lạc báo phụ huynh giờ dự kiến mới." },
+      { "id": "L2-MC2", "question_en": "When another relative or unfamiliar adult comes to pick up a student, what must the assistant verify?", "question_vi": "Khi có người lạ hoặc người thân khác đến đón học sinh thay phụ huynh, trợ lý cần kiểm tra giấy tờ gì?", "options": ["A. Only ask for the student's name", "B. Check the Student Pick-up Card and ID against the authorized list", "C. Let the child recognize them and leave", "D. Skip checking if they arrived by car"], "correct": "B", "explanation_en": "Always verify an authorized adult using the Pick-up Card or official ID before handing over the child.", "explanation_vi": "Phải xác minh người đón được ủy quyền bằng Thẻ đón hoặc giấy tờ tùy thân (ID) trước khi bàn giao." },
+      { "id": "L2-MC3", "question_en": "What is the standard international school bus policy regarding food and drinks on board?", "question_vi": "Quy định chung về ăn uống trên xe buýt trường quốc tế là gì?", "options": ["A. Breakfast sandwiches are allowed in the morning", "B. No eating or drinking on board; only bottled water is permitted", "C. Bottled soda with a cap is allowed", "D. Light snacks are freely allowed in the afternoon"], "correct": "B", "explanation_en": "Most schools ban food and drinks on the bus to maintain cleanliness and prevent choking/allergies, allowing only bottled water.", "explanation_vi": "Đa số quy định trường quốc tế cấm ăn uống trên xe để đảm bảo vệ sinh và tránh hóc nghẹn, chỉ cho phép nước lọc." },
+      { "id": "L2-MC4", "question_en": "When a parent calls asking for the bus ETA, in what order should the assistant respond?", "question_vi": "Khi phụ huynh gọi điện hỏi giờ xe đến dự kiến (ETA), trợ lý nên trả lời theo trình tự nào?", "options": ["A. State name & bus number → Share current location → Give estimated ETA", "B. Say 'I don't know' and hang up", "C. Hand the phone to the driver while driving", "D. Promise arrival in 1 minute regardless of traffic"], "correct": "A", "explanation_en": "A professional call follows: greeting with name/bus number, actual location, and estimated ETA.", "explanation_vi": "Cấu trúc cuộc gọi chuyên nghiệp gồm: Xưng danh, nêu vị trí thực tế và báo ETA ước tính." },
+      { "id": "L2-MC5", "question_en": "Can a student who did not register for After-School Activities (ASA) stay and take the late bus?", "question_vi": "Học sinh không đăng ký học ngoại khóa (ASA) có được tự ý ở lại trường đi chuyến xe muộn không?", "options": ["A. Yes, if there are empty seats", "B. No, the student must take the regular bus unless registered on the ASA late-bus list", "C. Yes, if friends invite them", "D. It depends on the driver"], "correct": "B", "explanation_en": "Late buses are strictly for students registered in ASA and listed on the approved roster.", "explanation_vi": "Chuyến xe muộn chỉ dành cho học sinh đã đăng ký hoạt động ngoại khóa theo danh sách được duyệt." },
+      { "id": "L2-MC6", "question_en": "If a student misses the morning bus by arriving after the waiting limit, who is responsible for getting the child to school?", "question_vi": "Nếu học sinh bị lỡ xe buýt buổi sáng do ra điểm đón trễ quá thời gian quy định, ai chịu trách nhiệm đưa trẻ đến trường?", "options": ["A. The bus must turn around to pick them up", "B. The school sends a private car", "C. Parents must arrange their own transport to bring the child to school", "D. The driver is responsible"], "correct": "C", "explanation_en": "School handbooks state that if a student misses the bus due to lateness, parents are responsible for school transport.", "explanation_vi": "Quy định các trường (SSIS, BVIS, Liwa) nêu rõ khi học sinh lỡ xe do đến trễ, phụ huynh có trách nhiệm tự đưa con đến trường." },
+      { "id": "L2-MC7", "question_en": "When a labeled Lost & Found item (with student name and class) is found on the bus, what should the assistant do?", "question_vi": "Khi phát hiện đồ dùng bỏ quên (Lost & Found) có dán tên và lớp học sinh trên xe, trợ lý nên xử lý ra sao?", "options": ["A. Leave it at the final stop", "B. Keep it safely and return it to the student/parent or turn it in to the school office/homeroom teacher", "C. Take it home for safekeeping", "D. Give it to another student to hold"], "correct": "B", "explanation_en": "Labeled items must be kept safely and returned to the owner or handed to the school office.", "explanation_vi": "Đồ có dán tên cần được bảo quản an toàn và hoàn trả cho học sinh/phụ huynh hoặc bàn giao cho bộ phận phụ trách của trường." },
+      { "id": "L2-MC8", "question_en": "When a parent wants to change afternoon bus plans (e.g., picking the child up at school), what is the proper notification channel?", "question_vi": "Khi phụ huynh muốn báo thay đổi lịch đi xe buổi chiều (ví dụ tự đến đón tại trường), kênh thông báo đúng quy định là gì?", "options": ["A. Send a verbal message through the young child", "B. Notify the Transport Office via message, email, or school portal before the cutoff time", "C. Call the driver right when the bus starts moving", "D. No advance notice is required"], "correct": "B", "explanation_en": "Schedule changes must be submitted in writing/via the official system to the Transport Office on time.", "explanation_vi": "Mọi thay đổi lịch trình phải được phụ huynh thông báo bằng văn bản/email/ứng dụng cho Bộ phận Điều phối xe đúng hạn để cập nhật danh sách." },
+      { "id": "L2-MC9", "question_en": "When dropping off a young student (under 11) whose home is across the street, what should the assistant do?", "question_vi": "Khi trả học sinh nhỏ (dưới 11 tuổi) mà nhà ở phía bên kia đường, trợ lý cần làm gì?", "options": ["A. Let the child run quickly across the street alone", "B. Escort the child safely across the street and hand them over directly to the parent", "C. Ask an older student to lead them", "D. Honk the horn as a signal and drive off"], "correct": "B", "explanation_en": "The assistant must escort young children across the street and complete a hand-to-hand handover.", "explanation_vi": "Trợ lý có trách nhiệm đi cùng trẻ dưới 11 tuổi khi qua đường và bàn giao tận tay người lớn được ủy quyền." },
+      { "id": "L2-MC10", "question_en": "Which English sentence is most polite and clear when you did not catch information over the phone?", "question_vi": "Mẫu câu tiếng Anh nào lịch sự và rõ ràng nhất để hỏi lại khi bạn chưa nghe kịp thông tin qua điện thoại?", "options": ["A. Speak louder, I can't hear you.", "B. What did you say?", "C. Sorry, could you please speak a little slower and repeat the student's name?", "D. Call me back later."], "correct": "C", "explanation_en": "'Sorry, could you please speak a little slower...' keeps a polite, professional tone and confirms exact details.", "explanation_vi": "Câu 'Sorry, could you please speak a little slower...' giúp giữ thái độ chuyên nghiệp và xác nhận chính xác thông tin." }
+    ],
+    "dialogue_completion": [
+      { "id": "L2-DC1", "prompt_vi": "Hoàn thành câu báo giờ đến dự kiến khi trời mưa kẹt xe:", "sentence": "Due to heavy rain and traffic, our ______ arrival time is 7:35 AM.", "answer": "estimated", "explanation_vi": "'estimated arrival time' (ETA) là thuật ngữ chuẩn chỉ giờ đến dự kiến." },
+      { "id": "L2-DC2", "prompt_vi": "Hoàn thành câu xác nhận đồ thất lạc tìm thấy trên xe:", "sentence": "We found Mia's jacket on the bus; I will keep it ______ and return it tomorrow.", "answer": "safely", "explanation_vi": "'keep it safely' (cất giữ cẩn thận) tạo sự yên tâm cho phụ huynh." }
+    ],
+    "writing_tasks": [
+      { "id": "L2-W1", "task_vi": "Viết tin nhắn (3 câu) báo phụ huynh xe trễ 20 phút do tắc đường giờ cao điểm và nêu ETA mới là 4:45 PM.", "sample_answer_en": "Dear Parents on Bus 09, due to heavy rush-hour traffic, our bus will be about 20 minutes late today. Our new estimated arrival time at your stop is 4:45 PM. Thank you for your patience!" },
+      { "id": "L2-W2", "task_vi": "Viết 1 tin nhắn (2–3 câu) thông báo tìm thấy hộp cơm trưa của học sinh bỏ quên trên xe và hẹn trả vào sáng mai.", "sample_answer_en": "Hello Mr. Davis, Tom left his lunch box on Bus 09 this afternoon. I am keeping it safely and will hand it back to him tomorrow morning." }
+    ]
+  }
+}

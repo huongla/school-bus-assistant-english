@@ -1,0 +1,75 @@
+{
+  "addons_version": "2.1",
+  "quick_messages": [
+    {
+      "id": "qm-1",
+      "category": "Punctuality",
+      "title_en": "2-Minute Morning Wait Alert",
+      "title_vi": "Nhắc chờ tối đa 2 phút buổi sáng",
+      "en": "Good morning! Bus 05 arrived at your stop and waited 2 minutes. Please let us know if your child is absent today.",
+      "vi": "Chào buổi sáng! Xe số 05 đã đến trạm và chờ 2 phút. Xin báo giúp em nếu hôm nay bé nghỉ học ạ."
+    },
+    {
+      "id": "qm-2",
+      "category": "Delay",
+      "title_en": "Heavy Traffic Delay (>15m)",
+      "title_vi": "Báo xe trễ do kẹt xe (>15 phút)",
+      "en": "Dear Parents, everyone is safe on board. Due to heavy traffic, our bus is running about 20 minutes late. New ETA is 4:25 PM.",
+      "vi": "Kính gửi phụ huynh, mọi người trên xe đều an toàn. Do kẹt xe, chuyến xe trễ khoảng 20 phút. Giờ đến dự kiến mới là 4:25 chiều."
+    },
+    {
+      "id": "qm-3",
+      "category": "Drop-off",
+      "title_en": "No Authorized Adult — Returning to School",
+      "title_vi": "Không có người đón — Đưa bé về trường",
+      "en": "We waited at the stop, but no authorized adult was present. For safety, your child is staying with me on the bus and returning to the School Office.",
+      "vi": "Xe đã chờ tại điểm dừng nhưng chưa có người lớn được ủy quyền đón bé. Vì an toàn, bé ở lại trên xe cùng em và quay về Văn phòng trường."
+    },
+    {
+      "id": "qm-4",
+      "category": "Emergency",
+      "title_en": "Replacement Bus Dispatch",
+      "title_vi": "Sự cố kỹ thuật & Xe thay thế",
+      "en": "Important Update: Our bus pulled over safely due to a minor mechanical issue. All students are safe and calm. A replacement bus will arrive within 20 minutes.",
+      "vi": "Cập nhật quan trọng: Xe đã tấp vào lề an toàn do lỗi kỹ thuật nhỏ. Tất cả học sinh đều an toàn và bình tĩnh. Xe thay thế sẽ tới trong vòng 20 phút."
+    }
+  ],
+  "listening_speaking_scripts": [
+    {
+      "id": "ls-1",
+      "title_en": "60-Second Morning Boarding Flow",
+      "title_vi": "Quy trình 60 giây đón học sinh buổi sáng",
+      "lines": [
+        { "speaker": "Bus Assistant", "en": "Good morning! Welcome aboard Bus 05.", "vi": "Chào buổi sáng! Chào mừng lên xe số 05." },
+        { "speaker": "Bus Assistant", "en": "Please watch your step and tap your RFID card here.", "vi": "Con cẩn thận bước chân và quẹt thẻ RFID ở đây nhé." },
+        { "speaker": "Bus Assistant", "en": "Place your backpack under the seat and fasten your seatbelt.", "vi": "Con để ba lô dưới gầm ghế và thắt dây an toàn nhé." }
+      ]
+    },
+    {
+      "id": "ls-2",
+      "title_en": "Polite Boundary & Escalation Script",
+      "title_vi": "Kịch bản giữ ranh giới quy định & chuyển tiếp",
+      "lines": [
+        { "speaker": "Bus Assistant", "en": "I understand your request, and I appreciate your patience.", "vi": "Em hiểu yêu cầu của anh/chị và cảm ơn anh/chị đã thông cảm." },
+        { "speaker": "Bus Assistant", "en": "For child protection reasons, I don't have the authority to make an exception.", "vi": "Vì lý do bảo vệ trẻ em, em không có thẩm quyền tạo ngoại lệ ạ." },
+        { "speaker": "Bus Assistant", "en": "Please contact our Transport Coordinator at the office so they can review this right away.", "vi": "Anh/chị vui lòng liên hệ Điều phối viên xe buýt để bộ phận kiểm tra ngay nhé." }
+      ]
+    }
+  ],
+  "voice_glossary_terms": [
+    { "term": "ETA (Estimated Time of Arrival)", "phonetic": "/ˌiː.tiːˈeɪ/", "meaning_vi": "Giờ đến dự kiến" },
+    { "term": "RFID Card", "phonetic": "/ˌɑːr.ef.aɪˈdiː kɑːrd/", "meaning_vi": "Thẻ từ điểm danh thông minh" },
+    { "term": "Pick-up Card", "phonetic": "/ˈpɪk.ʌp kɑːrd/", "meaning_vi": "Thẻ đón học sinh có ảnh" },
+    { "term": "ASA (After-School Activity)", "phonetic": "/ˈæf.tər skuːl ækˈtɪv.ə.ti/", "meaning_vi": "Hoạt động ngoại khóa sau giờ học" },
+    { "term": "Transport Coordinator", "phonetic": "/ˈtræn.spɔːrt koʊˈɔːr.də.neɪ.tər/", "meaning_vi": "Điều phối viên tuyến xe buýt" },
+    { "term": "Safety Vest / CSRS", "phonetic": "/ˈseɪf.ti vest/", "meaning_vi": "Áo đai an toàn / Hệ thống giữ an toàn trẻ em" },
+    { "term": "Post-trip Child Check", "phonetic": "/poʊst trɪp tʃaɪld tʃek/", "meaning_vi": "Kiểm tra sót học sinh cuối chuyến" },
+    { "term": "Incident Report", "phonetic": "/ˈɪn.sɪ.dənt rɪˈpɔːrt/", "meaning_vi": "Báo cáo sự cố khách quan" }
+  ],
+  "deescalation_phrases": [
+    { "step": "1. Listen", "en": "I am listening. Please tell me what happened.", "vi": "Em đang lắng nghe đây ạ. Anh/chị cho em biết chuyện gì đã xảy ra nhé." },
+    { "step": "2. Acknowledge", "en": "I understand why you are upset, and I sincerely apologize for the inconvenience.", "vi": "Em hiểu lý do anh/chị bức xúc và thành thật xin lỗi vì sự bất tiện này." },
+    { "step": "3. Reassure", "en": "Please don't worry—your child is completely safe and supervised with me.", "vi": "Xin đừng lo lắng — bé đang hoàn toàn an toàn và được em giám sát chu đáo." },
+    { "step": "4. Resolve & Escalate", "en": "I will report this immediately to our Transport Coordinator so they can follow up today.", "vi": "Em sẽ báo ngay việc này cho Điều phối viên để bộ phận hỗ trợ anh/chị trong hôm nay." }
+  ]
+}

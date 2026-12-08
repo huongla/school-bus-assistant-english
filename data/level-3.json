@@ -1,0 +1,232 @@
+{
+  "level": 3,
+  "name_vi": "Cấp độ 3: Trung cấp nâng cao — Ranh giới thẩm quyền & Từ chối lịch sự",
+  "name_en": "Level 3: Upper-Intermediate — Boundaries & Polite Refusals",
+  "cefr_approx": "A2+-B1",
+  "goal_vi": "Từ chối khéo léo nhưng kiên quyết (7-9 câu) theo đúng quy định an toàn: không cho phụ huynh lên xe, không tự ý đổi điểm dừng/đi nhờ xe (play date), đưa trẻ về trường khi không có người đón và chuyển tiếp cho Điều phối viên.",
+  "unit_count": 4,
+  "units": [
+    {
+      "unit_number": 13,
+      "level": 3,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 13: Từ chối lịch sự khi phụ huynh muốn tự ý bước lên xe buýt",
+      "title_en": "Politely Declining Parents Boarding the Bus",
+      "context_vi": "Phụ huynh muốn bước lên xe buýt để tìm đồ cho con hoặc dắt con vào tận ghế cuối. Theo quy định bảo vệ trẻ em, phụ huynh và người ngoài không được phép lên xe.",
+      "goal_vi": "Từ chối kiên quyết, lịch sự và chủ động hỗ trợ giải quyết nhu cầu của phụ huynh ngay tại cửa xe.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Wait a second, let me get on the bus to help Emma find her jacket.", "vi": "Đợi chút, để tôi bước lên xe giúp Emma tìm cái áo khoác." },
+        { "speaker": "Bus Assistant", "en": "Excuse me, Mr. Taylor. For child protection and safety reasons, parents are not allowed to board the school bus.", "vi": "Xin lỗi anh Taylor. Vì lý do bảo vệ trẻ em và an toàn, phụ huynh không được phép bước lên xe buýt ạ." },
+        { "speaker": "Parent", "en": "I’ll just step in for ten seconds, I won’t bother anyone.", "vi": "Tôi chỉ bước vào 10 giây thôi, không làm phiền ai đâu." },
+        { "speaker": "Bus Assistant", "en": "I understand, Mr. Taylor, and I appreciate your help. However, school policy strictly prohibits unauthorized persons on the bus.", "vi": "Em hiểu ạ, anh Taylor, và cảm ơn anh muốn hỗ trợ. Tuy nhiên, quy định nhà trường nghiêm cấm người không có thẩm quyền lên xe." },
+        { "speaker": "Bus Assistant", "en": "Please wait here by the door. What does Emma’s jacket look like? I will look for it right now.", "vi": "Anh vui lòng đứng chờ ở cửa xe giúp em. Áo khoác của Emma trông như thế nào ạ? Em sẽ vào tìm giúp anh ngay." },
+        { "speaker": "Parent", "en": "It’s a red hoodie with stars on it. Thank you!", "vi": "Nó là áo khoác nỉ màu đỏ có hình ngôi sao. Cảm ơn bạn!" },
+        { "speaker": "Bus Assistant", "en": "Here it is, Mr. Taylor. Thank you for following our safety rules!", "vi": "Dạ đây rồi ạ anh Taylor. Cảm ơn anh đã tuân thủ quy định an toàn cùng nhà trường!" }
+      ],
+      "vocabulary": [
+        { "term": "Child protection", "meaning_vi": "Bảo vệ trẻ em", "note_vi": "Lý do tối quan trọng tại các trường quốc tế" },
+        { "term": "Board the bus", "meaning_vi": "Bước lên xe buýt", "note_vi": "Hành động chỉ dành cho học sinh đăng ký và nhân sự xe" },
+        { "term": "Strictly prohibits", "meaning_vi": "Nghiêm cấm", "note_vi": "Diễn đạt tính bắt buộc của quy định" },
+        { "term": "Unauthorized persons", "meaning_vi": "Người không có thẩm quyền", "note_vi": "Bao gồm cả phụ huynh và người lạ" },
+        { "term": "Wait here by the door", "meaning_vi": "Chờ ở cửa xe", "note_vi": "Đưa ra giải pháp thay thế ngay lập tức" }
+      ],
+      "policy_cultural_notes": [
+        "Luôn gọi tên phụ huynh (nếu biết), giữ giọng điềm tĩnh và đưa ra hành động hỗ trợ thay thế ('Để em lên tìm giúp anh/chị').",
+        "Nếu phụ huynh vẫn cố tình bước lên xe, giữ bình tĩnh, nhắc lại quy định một cách tôn trọng và báo ngay cho Điều phối viên."
+      ],
+      "policy_cultural_notes_en": [
+        "Address the parent by name if known, keep a calm voice, and immediately offer an alternative action ('I will check and bring it to you').",
+        "If a parent still insists on boarding, stay calm, restate the policy respectfully, and notify the Transport Coordinator right away."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Vì sao phụ huynh không được lên xe? Trợ lý đã đề nghị giúp đỡ như thế nào?",
+        "step1_en": "Answer: Why are parents not allowed to board the bus? How did the assistant offer to help?",
+        "step2": "Điền từ: 'For ___ protection and ___ reasons, parents are not allowed to ___ the bus.'",
+        "step2_en": "Fill in the blanks: 'For ___ protection and ___ reasons, parents are not allowed to ___ the bus.'",
+        "step3": "Luyện nói mẫu câu từ chối khách quan kết hợp đề nghị hỗ trợ.",
+        "step3_en": "Practice combining an objective policy refusal with an immediate offer to assist.",
+        "step4": "Đóng vai: Phụ huynh muốn lên xe chụp ảnh cho con ngày đầu đi học, trợ lý từ chối lịch sự theo quy định bảo vệ hình ảnh trẻ em.",
+        "step4_en": "Roleplay: A parent asks to board the bus to take a first-day photo; politely decline under child protection rules."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết câu trả lời mẫu (2–3 câu) từ chối lịch sự khi phụ huynh đề nghị bước lên xe để tự lấy đồ hoặc kiểm tra chỗ ngồi của con.",
+        "prompt_en": "Write a polite refusal (2-3 sentences) explaining that parents are not allowed to board the school bus for child protection and safety reasons.",
+        "hints": ["For safety and child protection reasons", "not allowed to board the bus", "I will check and bring it to you"],
+        "sample_answer_en": "I understand, Mrs. Brown, however, for child protection and safety reasons, parents are not allowed to board the school bus. Please wait right here and I will check Leo's seat and bring his jacket to you."
+      }
+    },
+    {
+      "unit_number": 14,
+      "level": 3,
+      "channel": "Tại cửa xe",
+      "title_vi": "Bài 14: Từ chối đổi điểm dừng đột xuất hoặc đi nhờ xe bạn (Play Date)",
+      "title_en": "Declining Unapproved Route Changes / Play Dates",
+      "context_vi": "Giờ trả chiều, phụ huynh xin cho bạn của con đi nhờ xe về nhà mình chơi (play date) hoặc xin thả con tại một điểm khác chưa đăng ký trước.",
+      "goal_vi": "Từ chối kiên quyết dựa trên quy định văn bản và hướng dẫn liên hệ Điều phối viên xe buýt.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Hi! Can Leo’s friend, Tom, get off at our stop today for a play date?", "vi": "Chào bạn! Hôm nay bạn của Leo là Tom có thể xuống ở trạm nhà tôi để sang chơi cùng được không?" },
+        { "speaker": "Bus Assistant", "en": "Good afternoon, Mrs. Brown. Let me check the bus list for today.", "vi": "Chào buổi chiều chị Brown. Để em kiểm tra lại danh sách xe hôm nay ạ." },
+        { "speaker": "Parent", "en": "Tom’s mom already texted me that it’s okay.", "vi": "Mẹ của Tom đã nhắn tin cho tôi nói là đồng ý rồi." },
+        { "speaker": "Bus Assistant", "en": "I understand, Mrs. Brown. However, school policy does not allow students to change stops or buses without written approval from the Transport Office.", "vi": "Em hiểu ạ, chị Brown. Tuy nhiên, quy định của nhà trường không cho phép học sinh đổi điểm dừng hoặc đổi xe nếu chưa có xác nhận bằng văn bản từ Văn phòng Điều phối xe." },
+        { "speaker": "Parent", "en": "It’s just one stop away. Can you make an exception this time?", "vi": "Chỉ cách có một trạm thôi mà. Bạn linh động giúp tôi lần này được không?" },
+        { "speaker": "Bus Assistant", "en": "I’m sorry, I don’t have the authority to change the route for safety reasons.", "vi": "Em rất tiếc, vì lý do an toàn nên em không có thẩm quyền tự thay đổi tuyến xe ạ." },
+        { "speaker": "Bus Assistant", "en": "Please contact our Transport Coordinator at this number so they can check and update the list for next time.", "vi": "Chị vui lòng liên hệ Điều phối viên xe buýt qua số này để bộ phận kiểm tra và cập nhật danh sách cho lần sau nhé." },
+        { "speaker": "Parent", "en": "Alright, I will call the office then. Thank you.", "vi": "Được rồi, vậy tôi sẽ gọi cho văn phòng. Cảm ơn bạn." }
+      ],
+      "vocabulary": [
+        { "term": "Play date", "meaning_vi": "Buổi sang nhà bạn chơi", "note_vi": "Tình huống phổ biến xin đi nhờ tuyến khác" },
+        { "term": "Written approval", "meaning_vi": "Xác nhận bằng văn bản", "note_vi": "Qua email/app trước hạn quy định" },
+        { "term": "Make an exception", "meaning_vi": "Linh động / ngoại lệ", "note_vi": "Cụm từ phụ huynh hay dùng để thuyết phục" },
+        { "term": "Authority", "meaning_vi": "Thẩm quyền", "note_vi": "Xác định ranh giới trách nhiệm của trợ lý" },
+        { "term": "Transport Coordinator", "meaning_vi": "Điều phối viên xe buýt", "note_vi": "Đầu mối có quyền phê duyệt đổi tuyến" }
+      ],
+      "policy_cultural_notes": [
+        "Không bao giờ tự ý thay đổi điểm dừng chỉ qua tin nhắn cá nhân giữa hai phụ huynh hoặc lời nói miệng.",
+        "Thông thường trường yêu cầu phụ huynh báo thay đổi bằng văn bản trước 11:00 trưa hoặc trước 1 ngày tùy quy định từng trường."
+      ],
+      "policy_cultural_notes_en": [
+        "Never alter a bus stop based solely on private text messages between parents or verbal requests.",
+        "Schools typically require written notice to the Transport Office before 11:00 AM or one day in advance."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Vì sao tin nhắn của mẹ Tom chưa đủ điều kiện? Trợ lý hướng dẫn liên hệ ai?",
+        "step1_en": "Answer: Why wasn't Tom's mom's text message enough? Who did the assistant advise the parent to contact?",
+        "step2": "Điền từ: 'I don’t have the ___ to change the route for ___ reasons.'",
+        "step2_en": "Fill in the blanks: 'I don’t have the ___ to change the route for ___ reasons.'",
+        "step3": "Luyện nói mượt mà mẫu câu: 'I understand, however, school policy does not allow...'",
+        "step3_en": "Practice saying smoothly: 'I understand, however, school policy does not allow...'",
+        "step4": "Đóng vai: Phụ huynh xin tài xế dừng ngang đường gần siêu thị cho tiện đường về nhà, trợ lý giải thích xe chỉ dừng tại điểm quy định.",
+        "step4_en": "Roleplay: A parent asks the driver to drop their child near a supermarket along the road; explain that buses only stop at approved points."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn từ chối lịch sự khi phụ huynh nhắn tin xin cho bạn của con đi nhờ xe về nhà chơi (play date) nhưng chưa có email duyệt từ Trường.",
+        "prompt_en": "Write a polite refusal message (3 sentences) explaining that play-date bus changes require written approval from the Transport Coordinator.",
+        "hints": ["play date", "written approval from the Transport Coordinator", "cannot allow a student to change buses"],
+        "sample_answer_en": "Hello Mrs. Green, thank you for letting me know. However, school policy does not allow students to ride a different bus for a play date without prior written approval from our Transport Coordinator. Please email the Transport Office so they can assist you."
+      }
+    },
+    {
+      "unit_number": 15,
+      "level": 3,
+      "channel": "Qua điện thoại",
+      "title_vi": "Bài 15: Xử lý khi không có người lớn đón — Đưa học sinh về lại trường",
+      "title_en": "No Authorized Adult at Drop-off — Returning Student to School",
+      "context_vi": "Xe đến điểm trả buổi chiều nhưng không có phụ huynh hay người được ủy quyền ra đón. Sau khi chờ theo quy định và gọi điện, trợ lý thông báo giữ bé trên xe và đưa về văn phòng trường.",
+      "goal_vi": "Thông báo bình tĩnh, rõ ràng quy trình an toàn đưa trẻ về trường và địa điểm phụ huynh cần tới đón.",
+      "dialogue": [
+        { "speaker": "Bus Assistant", "en": "Hello Mr. Smith, this is Lan, Bus Assistant on Bus 04.", "vi": "Xin chào anh Smith, em là Lan, trợ lý xe buýt số 04 ạ." },
+        { "speaker": "Parent", "en": "Hi Lan! Has the bus arrived at our stop?", "vi": "Chào Lan! Xe tới điểm dừng nhà tôi rồi à?" },
+        { "speaker": "Bus Assistant", "en": "Yes, we waited at the stop, but there is no authorized adult here to receive Mia.", "vi": "Dạ xe đã chờ tại điểm dừng nhưng hiện chưa có người lớn được ủy quyền ra đón bé Mia ạ." },
+        { "speaker": "Parent", "en": "Oh no, I’m stuck in traffic! Can she just walk to the lobby by herself?", "vi": "Ôi không, tôi đang kẹt xe! Bé tự đi bộ vào sảnh một mình được không?" },
+        { "speaker": "Bus Assistant", "en": "I’m sorry, school safety policy does not allow young students to leave the bus alone.", "vi": "Em rất tiếc, quy định an toàn của trường không cho phép học sinh nhỏ tự xuống xe một mình ạ." },
+        { "speaker": "Bus Assistant", "en": "Mia will stay safely with me on the bus, and we will bring her back to the School Office after the route finishes.", "vi": "Bé Mia sẽ ngồi an toàn cùng em trên xe và xe sẽ đưa bé về lại Văn phòng trường sau khi trả xong các bạn khác." },
+        { "speaker": "Parent", "en": "Okay, I understand. What time will the bus be back at school?", "vi": "Được rồi, tôi hiểu. Mấy giờ xe về tới trường vậy bạn?" },
+        { "speaker": "Bus Assistant", "en": "Around 4:45 PM. Please pick her up at the School Reception and bring your ID. Thank you!", "vi": "Khoảng 4:45 chiều ạ. Anh vui lòng đến đón bé tại Quầy Lễ tân trường và mang theo giấy tờ tùy thân nhé. Em cảm ơn!" }
+      ],
+      "vocabulary": [
+        { "term": "Leave the bus alone", "meaning_vi": "Xuống xe một mình", "note_vi": "Cấm tuyệt đối với học sinh nhỏ" },
+        { "term": "Stay safely with me", "meaning_vi": "Ở lại an toàn cùng tôi", "note_vi": "Trấn an phụ huynh rằng trẻ được giám sát" },
+        { "term": "Return to school", "meaning_vi": "Đưa quay lại trường", "note_vi": "Quy trình chuẩn khi không có người đón" },
+        { "term": "After the route finishes", "meaning_vi": "Sau khi kết thúc tuyến trả", "note_vi": "Xe tiếp tục trả các học sinh khác rồi mới về trường" }
+      ],
+      "policy_cultural_notes": [
+        "Không bao giờ để học sinh tiểu học/mầm non tự đi về hoặc giao cho người chưa được xác minh.",
+        "Gọi báo ngay cho Điều phối viên/Văn phòng trường để phối hợp đón bé tại trường và ghi nhận vào sổ trả muộn."
+      ],
+      "policy_cultural_notes_en": [
+        "Never let primary or kindergarten students walk home alone or release them to an unverified person.",
+        "Call the Transport Coordinator/School Office immediately to coordinate parent pick-up at school and log the late return."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Phụ huynh đề nghị gì và vì sao trợ lý từ chối? Phụ huynh cần đến đâu đón con?",
+        "step1_en": "Answer: What did the parent request and why did the assistant refuse? Where should the parent go to collect their child?",
+        "step2": "Điền từ: 'Mia will stay ___ with me, and we will bring her ___ to the School Office.'",
+        "step2_en": "Fill in the blanks: 'Mia will stay ___ with me, and we will bring her ___ to the School Office.'",
+        "step3": "Luyện nói câu trấn an: 'She is safe with me on the bus.'",
+        "step3_en": "Practice the reassuring sentence: 'She is safe with me on the bus.'",
+        "step4": "Đóng vai: Gọi lần đầu không liên lạc được, trợ lý gửi tin nhắn mẫu rồi phụ huynh gọi lại sau 10 phút.",
+        "step4_en": "Roleplay: The first call goes unanswered; send a template SMS and handle the parent's callback 10 minutes later."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn khẩn thông báo không có người lớn được ủy quyền tại điểm trả và bạn đang đưa học sinh quay lại văn phòng trường.",
+        "prompt_en": "Write an urgent message (3 sentences) informing a parent that no authorized adult was at the drop-off point and the child is returning to school.",
+        "hints": ["no authorized adult at [Stop]", "returning to school", "pick up at the School Office"],
+        "sample_answer_en": "Dear Mr. Parker, we arrived at Stop 5 at 4:10 PM, but no authorized adult was present to receive Leo. Per school safety policy, he is staying on the bus and returning to school. Please pick him up at the School Office."
+      }
+    },
+    {
+      "unit_number": 16,
+      "level": 3,
+      "channel": "Tại cửa xe / Điện thoại",
+      "title_vi": "Bài 16: Chuyển tiếp yêu cầu vượt thẩm quyền cho Điều phối viên",
+      "title_en": "Escalating Out-of-Scope Requests to the Transport Coordinator",
+      "context_vi": "Phụ huynh yêu cầu đổi giờ đón, đổi điểm dừng cố định hoặc khiếu nại về phí/chính sách xe buýt. Trợ lý ghi nhận, giải thích giới hạn thẩm quyền và chuyển tiếp cho Điều phối viên.",
+      "goal_vi": "Không tự hứa điều ngoài khả năng, cung cấp đúng thông tin liên hệ và báo cáo lại cho quản lý.",
+      "dialogue": [
+        { "speaker": "Parent", "en": "Can you pick up my son 10 minutes later every morning? 6:45 AM is too early for us.", "vi": "Bạn có thể đón con trai tôi trễ hơn 10 phút mỗi sáng được không? 6:45 sáng sớm quá." },
+        { "speaker": "Bus Assistant", "en": "Good morning, Mrs. Wilson. I understand 6:45 AM feels early for your family.", "vi": "Chào buổi sáng chị Wilson. Em hiểu 6:45 sáng hơi sớm đối với gia đình mình ạ." },
+        { "speaker": "Parent", "en": "Yes, please adjust the schedule starting tomorrow.", "vi": "Đúng vậy, nhờ bạn điều chỉnh lịch từ ngày mai nhé." },
+        { "speaker": "Bus Assistant", "en": "I’m sorry, I cannot change the bus schedule or stop timing, as all routes are set by the school.", "vi": "Em rất tiếc, em không thể tự thay đổi lịch trình hay giờ dừng xe vì toàn bộ tuyến đều do nhà trường sắp xếp ạ." },
+        { "speaker": "Bus Assistant", "en": "However, you can discuss this request with our Transport Coordinator. Here is their phone number and email.", "vi": "Tuy nhiên, chị có thể trao đổi yêu cầu này với Điều phối viên xe buýt của trường. Đây là số điện thoại và email của bộ phận ạ." },
+        { "speaker": "Parent", "en": "Okay, will you let them know I’m going to call?", "vi": "Được rồi, bạn có báo trước cho họ biết tôi sẽ gọi không?" },
+        { "speaker": "Bus Assistant", "en": "Yes, I will note your request and report it to our Coordinator right after the morning trip.", "vi": "Dạ có ạ, em sẽ ghi nhận lại yêu cầu và báo cho Điều phối viên ngay sau chuyến xe sáng nay." }
+      ],
+      "vocabulary": [
+        { "term": "Adjust the schedule", "meaning_vi": "Điều chỉnh lịch trình", "note_vi": "Việc thuộc thẩm quyền phòng vận hành" },
+        { "term": "Set by the school", "meaning_vi": "Do nhà trường thiết lập", "note_vi": "Giải thích khách quan" },
+        { "term": "Here is their phone number", "meaning_vi": "Đây là số điện thoại của bộ phận", "note_vi": "Luôn chuẩn bị sẵn thẻ/số liên hệ Điều phối viên" },
+        { "term": "Note your request", "meaning_vi": "Ghi nhận yêu cầu của anh/chị", "note_vi": "Thể hiện sự lắng nghe và chuyên nghiệp" }
+      ],
+      "policy_cultural_notes": [
+        "Chỉ làm và hứa những gì nằm trong phạm vi quyền hạn của trợ lý xe buýt.",
+        "Ghi lại sự việc khách quan (không bình luận cảm tính) và chuyển về cho Điều phối viên ngay khi kết thúc chuyến."
+      ],
+      "policy_cultural_notes_en": [
+        "Only promise and act within the official authority of a bus assistant.",
+        "Record facts objectively without personal opinion and escalate them to the Transport Coordinator after the trip."
+      ],
+      "practice_4_steps": {
+        "step1": "Trả lời: Phụ huynh yêu cầu gì? Vì sao trợ lý không thể tự điều chỉnh giờ đón?",
+        "step1_en": "Answer: What did the parent request? Why can't the assistant adjust the pick-up time?",
+        "step2": "Điền từ: 'I cannot ___ the bus schedule, but you can discuss it with our ___.'",
+        "step2_en": "Fill in the blanks: 'I cannot ___ the bus schedule, but you can discuss it with our ___.'",
+        "step3": "Luyện nói câu chuyển tiếp: 'I will note your request and report it right after the trip.'",
+        "step3_en": "Practice the escalation line: 'I will note your request and report it right after the trip.'",
+        "step4": "Đóng vai: Phụ huynh muốn chuyển điểm đón từ đầu ngõ vào sát cửa nhà trong hẻm nhỏ, trợ lý chuyển tiếp cho Điều phối viên.",
+        "step4_en": "Roleplay: A parent asks to move the stop into a narrow alley in front of their house; escalate the request to the Transport Coordinator."
+      },
+      "writing_exercise": {
+        "task_vi": "Viết tin nhắn chuyển tiếp một yêu cầu vượt thẩm quyền (đổi điểm dừng cố định) sang Điều phối viên xe buýt kèm thông tin liên hệ.",
+        "prompt_en": "Write a message (2-3 sentences) escalating a permanent stop-change request to the Transport Coordinator and providing contact details.",
+        "hints": ["do not have the authority to change", "Transport Coordinator", "please contact..."],
+        "sample_answer_en": "Hello Mrs. Adams, I do not have the authority to change assigned bus stops. Please contact our Transport Coordinator at 090-123-4567 or transport@school.edu so they can review your request."
+      }
+    }
+  ],
+  "end_of_level_test": {
+    "title_en": "Level 3 Final Assessment: Boundaries & Polite Refusals",
+    "title_vi": "Bài kiểm tra cuối Cấp độ 3: Ranh giới thẩm quyền & Từ chối lịch sự",
+    "passing_score_en": "Minimum 8/10 multiple-choice correct plus completed dialogue & writing tasks",
+    "passing_score": "Tối thiểu 8/10 câu trắc nghiệm và hoàn thành đủ bài hội thoại + bài viết",
+    "multiple_choice": [
+      { "id": "L3-MC1", "question_en": "When a parent wants to board the bus to look for their child's jacket, how should the assistant respond?", "question_vi": "Khi phụ huynh đòi tự ý bước lên xe buýt để tìm áo khoác cho con, trợ lý phải xử lý thế nào?", "options": ["A. Let them board quickly for 30 seconds", "B. Politely refuse under child-protection rules and retrieve the jacket for them", "C. Ask the driver to stand guard", "D. Shout at the parent to step off"], "correct": "B", "explanation_en": "Child protection and safety rules strictly prohibit parents or unauthorized adults from boarding the bus.", "explanation_vi": "Quy định an toàn và bảo vệ trẻ em nghiêm cấm phụ huynh hoặc người không có thẩm quyền tự ý lên xe buýt." },
+      { "id": "L3-MC2", "question_en": "A parent privately texts you asking to let their child ride a different bus for a play date. What should you do?", "question_vi": "Phụ huynh nhắn tin riêng cho trợ lý xin cho con đi nhờ xe khác để sang nhà bạn chơi (play date). Trợ lý cần làm gì?", "options": ["A. Agree if both parents texted each other", "B. Politely decline because route changes require prior written approval from the Transport Office", "C. Ask the driver and let them ride", "D. Allow it just this once"], "correct": "B", "explanation_en": "Only the Transport Office/Coordinator may approve bus or stop changes in writing ahead of time.", "explanation_vi": "Chỉ Điều phối viên xe buýt mới có thẩm quyền duyệt đổi tuyến bằng văn bản trước khi thực hiện." },
+      { "id": "L3-MC3", "question_en": "At an afternoon drop-off for a young student, no parent or authorized adult is present. What must the assistant do?", "question_vi": "Nếu đến điểm trả buổi chiều mà không có phụ huynh hoặc người được ủy quyền ra đón (đối với học sinh nhỏ), trợ lý phải làm gì?", "options": ["A. Let the child wait alone on the sidewalk", "B. Leave the child with any apartment security guard", "C. Keep the child on the bus, call to inform the parent, and return the child to the School Office", "D. Wait at the stop for 30 minutes"], "correct": "C", "explanation_en": "Never release a young child without an authorized adult; keep them safe on board and return them to school.", "explanation_vi": "Tuyệt đối không để trẻ nhỏ xuống xe khi không có người lớn được ủy quyền; phải đưa trẻ quay lại trường an toàn." },
+      { "id": "L3-MC4", "question_en": "Which sentence demonstrates an objective, policy-based refusal without blaming the parent?", "question_vi": "Mẫu câu nào thể hiện đúng tinh thần từ chối khách quan, không đổ lỗi cá nhân?", "options": ["A. I don't want to help you.", "B. School policy does not allow route changes without written approval from the Transport Office.", "C. That is your fault.", "D. Ask the driver, not me."], "correct": "B", "explanation_en": "Using 'School policy does not allow...' keeps the refusal objective and professional.", "explanation_vi": "Dùng 'School policy does not allow...' giúp phụ huynh hiểu đây là quy định chung của nhà trường." },
+      { "id": "L3-MC5", "question_en": "When a parent makes an out-of-scope request (like permanently changing pick-up time), what should you do?", "question_vi": "Khi gặp yêu cầu vượt thẩm quyền (như đổi giờ đón cố định), trợ lý nên làm gì?", "options": ["A. Promise to fix it tomorrow morning", "B. Explain your authority limit and provide the Transport Coordinator's contact details", "C. Refuse without giving any explanation", "D. Change the time on the bus list yourself"], "correct": "B", "explanation_en": "Only make commitments within your role and escalate out-of-scope requests to the Transport Coordinator.", "explanation_vi": "Chỉ hứa trong phạm vi thẩm quyền và chuyển tiếp đúng đầu mối có trách nhiệm." },
+      { "id": "L3-MC6", "question_en": "May a student get off at a different unregistered stop simply because 'it is close to home'?", "question_vi": "Học sinh có được phép tự ý xuống ở một trạm khác không phải trạm đăng ký vì lý do 'chỉ cách nhà một đoạn' không?", "options": ["A. Yes, if the driver agrees", "B. Yes, if the student asks politely", "C. No, students may only board and exit at their registered, school-approved stop", "D. Yes, on Fridays only"], "correct": "C", "explanation_en": "School safety rules require students to board and exit strictly at their approved designated stop.", "explanation_vi": "Các trường quy định nghiêm ngặt học sinh chỉ được đón/trả tại đúng điểm dừng đã đăng ký trong hệ thống." },
+      { "id": "L3-MC7", "question_en": "At afternoon drop-off, if an alternate pick-up adult forgot the Pick-up Card, what must the assistant/school do?", "question_vi": "Tại điểm trả buổi chiều, nếu người đến đón thay quên mang Thẻ đón (Pick-up Card), trợ lý/nhà trường cần làm gì?", "options": ["A. Hand over the child immediately if they know the child's name", "B. Check official photo ID against the authorized list or verify with the school office/parent", "C. Refuse unconditionally without checking anything", "D. Take a photo of them and hand over the child"], "correct": "B", "explanation_en": "When the card is missing, verify official ID and confirm authorization before releasing the child.", "explanation_vi": "Khi quên thẻ đón, cần kiểm tra ID chính thức và đối chiếu xác nhận ủy quyền để đảm bảo an toàn tuyệt đối cho trẻ." },
+      { "id": "L3-MC8", "question_en": "Under Confidentiality rules, when a parent asks about another student's behavior or personal details, how should you respond?", "question_vi": "Theo nguyên tắc bảo mật (Confidentiality), khi phụ huynh hỏi thăm về lỗi vi phạm hoặc thông tin của một học sinh khác trên xe, trợ lý nên xử lý thế nào?", "options": ["A. Share all details so the parent feels informed", "B. Keep information confidential, politely decline to comment on other students, and refer them to the school", "C. Mention only the other student's name", "D. Ask the driver before answering"], "correct": "B", "explanation_en": "Student privacy must be protected; never discuss one student's matters with another family.", "explanation_vi": "Thông tin của học sinh phải được bảo mật tuyệt đối, không thảo luận chuyện của trẻ này với phụ huynh của trẻ khác." },
+      { "id": "L3-MC9", "question_en": "Which English sentence is best when a parent pushes you to 'make an exception just this once'?", "question_vi": "Câu tiếng Anh nào chuẩn mực nhất để từ chối khi phụ huynh nài nỉ 'Linh động giúp tôi lần này thôi' (make an exception)?", "options": ["A. No, I don't want to get in trouble.", "B. That is impossible, stop asking.", "C. I'm sorry, I don't have the authority to make an exception for safety reasons.", "D. Ask the driver, not me."], "correct": "C", "explanation_en": "Stating your boundary ('don't have the authority') tied to 'safety reasons' is firm and respectful.", "explanation_vi": "Nêu rõ ranh giới thẩm quyền ('don't have the authority') gắn với lý do an toàn ('for safety reasons') giúp phụ huynh dễ chấp nhận hơn." },
+      { "id": "L3-MC10", "question_en": "Before leaving school in the afternoon, a student says 'I'm staying for a club today,' while the bus list marks them RIDING. What should you do?", "question_vi": "Buổi chiều trước khi xe rời trường, học sinh tự nói với trợ lý rằng 'Con ở lại học ngoại khóa không đi xe buýt', nhưng danh sách vẫn ghi CÓ. Trợ lý cần làm gì?", "options": ["A. Trust the child and cross their name off immediately", "B. Verify with the school office/teacher or call the parent to confirm before departing", "C. Let the student walk back to class alone", "D. Ask classmates if it is true"], "correct": "B", "explanation_en": "Never remove a listed student solely on their word; always verify with school staff or the parent first.", "explanation_vi": "Theo quy trình (như Jebel Ali School), không tự ý bỏ lại học sinh có tên trên danh sách chỉ dựa vào lời nói của trẻ mà phải xác minh với trường/phụ huynh." }
+    ],
+    "dialogue_completion": [
+      { "id": "L3-DC1", "prompt_vi": "Hoàn thành câu từ chối linh động ngoài quy định:", "sentence": "I am sorry, I do not have the ______ to make an exception for safety reasons.", "answer": "authority", "explanation_vi": "'authority' (thẩm quyền) là từ khóa quan trọng để giữ ranh giới nghiệp vụ." },
+      { "id": "L3-DC2", "prompt_vi": "Hoàn thành câu hướng dẫn phụ huynh liên hệ đúng bộ phận:", "sentence": "Please contact our Transport ______ so they can update the bus register.", "answer": "Coordinator", "explanation_vi": "'Transport Coordinator' là Điều phối viên xe buýt." }
+    ],
+    "writing_tasks": [
+      { "id": "L3-W1", "task_vi": "Viết tin nhắn (3 câu) từ chối lịch sự khi phụ huynh xin cho bé xuống ở trạm nhà bạn để đi play date nhưng chưa có xác nhận của trường.", "sample_answer_en": "Hello Mrs. Brown, I understand Tom and Leo want to have a play date today. However, school policy does not allow students to change buses or stops without written approval from the Transport Office. Please contact our Transport Coordinator before 1:00 PM for future requests." },
+      { "id": "L3-W2", "task_vi": "Viết tin nhắn khẩn (3 câu) báo phụ huynh rằng không có người đón tại điểm dừng và bé đang được đưa quay lại Văn phòng Trường.", "sample_answer_en": "Dear Mr. Lee, Bus 04 arrived at Stop 2 at 4:15 PM, but no authorized adult was present to collect Mia. For her safety, she is remaining on the bus and returning to school. Please pick her up at the School Office." }
+    ]
+  }
+}
